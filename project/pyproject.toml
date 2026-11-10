@@ -1,0 +1,27 @@
+[project]
+name = "reinvent4-playground"
+version = "0.1.0"
+description = "Eksperymenty de novo z generatorem Reinvent"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch==2.12.0",
+  "torchvision>=0.27,<0.28",
+  "reinvent @ git+https://github.com/MolecularAI/REINVENT4.git@3cf206ea5b385ac955dc44bbae6063b55ee31e0a",
+  "jupyterlab>=4,<5",
+  "ipykernel>=6,<8",
+  "seaborn>=0.13,<0.14",
+  "pandas>=3.1.0",
+  "scipy>=1.17.1",
+]
+
+# Jawnie wybieramy PyPI zamiast indeksu CUDA z konfiguracji upstream.
+[tool.uv]
+package = false
+no-sources-package = ["torch", "torchvision"]
+required-environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
