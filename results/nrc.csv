@@ -1,0 +1,7 @@
+step,change,parameters_m,test_accuracy_pct,epoch_time_change_pct
+1,BERT,5.0,84.7,
+2,RoPE,4.87,84.2,0
+3,GeGLU,4.87,85.6,17
+4,mean pooling,4.87,87.6,1
+5,unpadding,4.87,87.5,-32
+6,sliding window,4.87,88.3,4

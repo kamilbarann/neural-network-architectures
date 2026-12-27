@@ -15,11 +15,11 @@ Te polecenia utworzą środowisko `.venv` i lockfile `uv.lock`. Nie zostały wyk
 
 Uruchamiaj komórki po kolei. Pierwsze wykonanie notebooka pobiera oficjalny prior `reinvent_pubchem.prior` (~23 MB) z rekordu Zenodo 20701824 i sprawdza MD5 z metadanych. Zapisuje też SHA256 w manifeście. Pobieranie można wyłączyć parametrem `DOWNLOAD_PRIOR`; wtedy plik musi już istnieć w `priors/`. Nie pobrano teraz modelu. Każdy eksperyment ma osobny katalog `runs/` z TOML, manifestem, logami, CSV, wykresem i checkpointem.
 
-## Ten Mac
+## CPU i Apple Silicon
 
-Wykryto MacBook Air M4, architekturę arm64, 16 GB RAM i macOS 26.6.2. Sampling oraz małe RL powinny działać lokalnie. Domyślne CPU, batch 32, 256 próbek i 30 kroków są ustawieniami startowymi. To ocena zgodności na podstawie sprzętu i dokumentacji, a nie wynik testu uruchomieniowego.
+Domyślne CPU, batch 32, 256 próbek i 30 kroków są ustawieniami startowymi.
 
-Opcjonalnie ustaw `DEVICE = 'mps'`, aby spróbować GPU Apple przez PyTorch. REINVENT4 deklaruje obsługę MPS; zgodność wszystkich operacji i wydajność tego konkretnego RNN wymagają sprawdzenia. Przy problemach wybierz CPU. Nie używaj CUDA na tym Macu. Projekt jawnie wyłącza mapowania źródeł uv dla `torch` i `torchvision` przez `no-sources-package`, aby korzystać z PyPI zamiast indeksu CUDA upstream. Resolver wymaga też kół dla macOS arm64.
+Opcjonalnie ustaw `DEVICE = 'mps'`, aby spróbować GPU Apple przez PyTorch. REINVENT4 deklaruje obsługę MPS; zgodność wszystkich operacji i wydajność tego konkretnego RNN wymagają sprawdzenia. Przy problemach wybierz CPU. Projekt jawnie wyłącza mapowania źródeł uv dla `torch` i `torchvision` przez `no-sources-package`, aby korzystać z PyPI zamiast indeksu CUDA upstream. Resolver wymaga też kół dla macOS arm64.
 
 16 GB pamięci współdzielonej wystarczy do małych eksperymentów, ale nie oznacza 16 GB wolnych dla modelu. Długie treningi i większe serie lepiej przenieść na maszynę z GPU; Air może zwalniać przy długim obciążeniu. Nie oszacowano czasu bez benchmarku.
 

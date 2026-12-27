@@ -2,7 +2,7 @@
 name = "neural-networks-architectures-lab1"
 version = "1.0.0"
 description = "Neural Network Architectures lab 1"
-authors = [{name = "Jakub Adamczyk", email = "jadamczy@agh.edu.pl"}]
+authors = [{name = "Jakub Adamczyk"}]
 requires-python = "==3.12.*"
 
 dependencies = [

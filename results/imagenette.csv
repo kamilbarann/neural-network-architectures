@@ -1,0 +1,10 @@
+step,change,parameters_m,validation_accuracy_pct,gmacs,images_per_second
+1,"ResNet, old recipe",4.14,76.6,0.778,1524
+2,modern recipe,4.14,84.9,0.778,1520
+3,stage ratio,4.63,85.2,0.833,1524
+4,patchify stem,4.62,84.6,0.779,1771
+5,"depthwise conv, wider",5.55,87.4,0.975,1119
+6,inverted bottleneck,4.15,88.4,0.824,835
+7,"dw conv up, larger kernel",4.1,86.5,0.685,1512
+8,"GELU, fewer acts and norms",4.09,85.6,0.685,1860
+9,ConvNeXt-Femto,4.78,83.5,0.762,1898
