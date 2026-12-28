@@ -1,0 +1,629 @@
+09:33:34 <INFO> Reading run configuration from four_generator_results/mol2mol/train.toml using format toml
+09:33:34 <INFO> Python version 3.11.15
+09:33:34 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:34 <INFO> PyTorch compiled with None
+09:33:34 <INFO> RDKit version 2026.09.1
+09:33:34 <INFO>
+09:33:34 <INFO> Set seed for all random generators to 42
+09:33:34 <INFO> Starting 1 stage of Reinforcement Learning
+09:33:34 <WARN> priors/mol2mol.prior does not contain metadata
+09:33:34 <INFO> Number of network parameters: 17,713,863
+09:33:34 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+09:33:34 <WARN> priors/mol2mol.prior does not contain metadata
+09:33:34 <INFO> Number of network parameters: 17,713,863
+09:33:34 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+09:33:34 <INFO> Using generator Mol2Mol
+09:33:34 <INFO> Prior read from priors/mol2mol.prior
+09:33:34 <INFO> Agent read from priors/mol2mol.prior
+09:33:34 <INFO> Input molecules/fragments read from file four_generator_results/mol2mol/input.smi
+09:33:34 <WARN> randomize_smiles was set to True but the model was not trained with randomized SMILES.  Setting randomize_smiles to False.
+09:33:34 <INFO> Using reward strategy dap
+09:33:34 <INFO> Purging diversity filter memories after each stage
+09:33:34 <ERRO> Component reinvent_plugins.components.OpenEye.comp_rocs could not be imported: No module named 'openeye'
+09:33:34 <INFO> Registered scoring component GroupCount
+09:33:34 <INFO> Registered scoring component FragmentQed
+09:33:34 <INFO> Registered scoring component FragmentSlogP
+09:33:34 <INFO> Registered scoring component FragmentMolecularWeight
+09:33:34 <INFO> Registered scoring component FragmentTPSA
+09:33:34 <INFO> Registered scoring component FragmentDistanceMatrix
+09:33:34 <INFO> Registered scoring component FragmentNumAtomStereoCenters
+09:33:34 <INFO> Registered scoring component FragmentHBondAcceptors
+09:33:34 <INFO> Registered scoring component FragmentHBondDonors
+09:33:34 <INFO> Registered scoring component FragmentNumRotBond
+09:33:34 <INFO> Registered scoring component FragmentCsp3
+09:33:34 <INFO> Registered scoring component Fragmentnumsp
+09:33:34 <INFO> Registered scoring component Fragmentnumsp2
+09:33:34 <INFO> Registered scoring component Fragmentnumsp3
+09:33:34 <INFO> Registered scoring component FragmentEffectiveLength
+09:33:34 <INFO> Registered scoring component FragmentGraphLength
+09:33:34 <INFO> Registered scoring component FragmentLengthRatio
+09:33:34 <INFO> Registered scoring component FragmentNumHeavyAtoms
+09:33:34 <INFO> Registered scoring component FragmentNumHeteroAtoms
+09:33:34 <INFO> Registered scoring component FragmentNumRings
+09:33:34 <INFO> Registered scoring component FragmentNumAromaticRings
+09:33:34 <INFO> Registered scoring component FragmentNumAliphaticRings
+09:33:34 <INFO> Registered scoring component FragmentSlogP
+09:33:34 <INFO> Registered scoring component MatchingSubstructure
+09:33:34 <INFO> Registered scoring component MolVolume
+09:33:34 <INFO> Registered scoring component Qed
+09:33:34 <INFO> Registered scoring component LargestRingSize
+09:33:34 <INFO> Registered scoring component MolecularWeight
+09:33:34 <INFO> Registered scoring component GraphLength
+09:33:34 <INFO> Registered scoring component NumAtomStereoCenters
+09:33:34 <INFO> Registered scoring component HBondAcceptors
+09:33:34 <INFO> Registered scoring component HBondDonors
+09:33:34 <INFO> Registered scoring component NumRotBond
+09:33:34 <INFO> Registered scoring component Csp3
+09:33:34 <INFO> Registered scoring component numsp
+09:33:34 <INFO> Registered scoring component numsp2
+09:33:34 <INFO> Registered scoring component numsp3
+09:33:34 <INFO> Registered scoring component NumHeavyAtoms
+09:33:34 <INFO> Registered scoring component NumHeteroAtoms
+09:33:34 <INFO> Registered scoring component NumRings
+09:33:34 <INFO> Registered scoring component NumAromaticRings
+09:33:34 <INFO> Registered scoring component NumAliphaticRings
+09:33:34 <INFO> Registered scoring component SlogP
+09:33:34 <INFO> Registered scoring component LargestRingSize
+09:33:34 <INFO> Registered scoring component PMI
+09:33:34 <INFO> Registered scoring component RDKitDescriptors
+09:33:34 <INFO> Registered scoring component TanimotoSimilarity
+09:33:34 <INFO> Registered scoring component TanimotoDistance
+09:33:34 <INFO> Registered scoring component TPSA
+09:33:34 <INFO> Registered scoring component SAScore
+09:33:34 <ERRO> Component reinvent_plugins.components.comp_chemprop could not be imported: No module named 'chemprop'
+09:33:34 <ERRO> Component reinvent_plugins.components.comp_chemprop2 could not be imported: No module named 'chemprop'
+09:33:34 <INFO> Registered scoring component CustomAlerts
+09:33:34 <INFO> Registered scoring component DockStream
+09:33:34 <INFO> Registered scoring component ExternalProcess
+09:33:34 <INFO> Registered scoring component REST
+09:33:34 <INFO> Registered scoring component Icolos
+09:33:34 <INFO> Registered scoring component MMP
+09:33:34 <INFO> Registered scoring component Qptuna
+09:33:34 <INFO> Registered scoring component ReactionFilter
+09:33:34 <INFO> Registered scoring component RingPrecedence
+09:33:34 <INFO> Registered scoring component Maize
+09:33:34 <INFO> Registered scoring component SynthSense
+09:33:34 <INFO> Registered scoring component CAZP
+09:33:34 <INFO> Creating scoring component Qed
+09:33:34 <INFO> Writing tabular data for stage to four_generator_results/mol2mol/rl_1.csv
+09:33:34 <INFO> Starting stage 1 <<<
+09:33:35 <INFO> Sampled SMILES CoC(=O)C(=N)Nc1ccccc1 failed to sanitize.
+09:33:35 <INFO> Sampled SMILES CC(=O)Nc1cccccc1 failed to sanitize.
+09:33:36 <INFO> Score: 0.40 Agent NLL: 14.96 Valid:  69% Step: 1
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 17.6779 17.6779 -17.6779 0.0000000 CoC(=O)C(=N)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 15.5254 15.5254 75.7115 0.7127883 N=S=NOC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7127883 0.7128
+ | 14.8439 14.8439 -14.8439 0.0000000 CNC(=O)Nc1ccccc1)PO 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 19.6742 19.6742 36.8972 0.4419639 CP=NC(=Nc1ccccc1)NC(C)=O 1 CC(=O)Nc1ccccc1 0.4419639 0.4420
+ | 24.8595 24.8595 82.8324 0.8413425 CC(C)C(=O)SC(Nc1ccccc1)=C(C#N)C(F)(F)F 1 CC(=O)Nc1ccccc1 0.8413425 0.8413
+ | 13.9534 13.9534 83.0538 0.7578685 CC(=O)C(N)[C@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7578685 0.7579
+ | 19.7291 19.7291 81.5864 0.7915279 CC(N=c1[nH][nH]c(=O)s1)=C(C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7915279 0.7915
+ | 15.5270 15.5270 -15.5270 0.0000000 CC(=O)NNc1ccccc1)N=C(C)N 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 26.3808 26.3808 25.2002 0.4029764 CSI=C/C(=N/O)c1ccccc1 1 CC(=O)Nc1ccccc1 0.4029764 0.4030
+ | 17.1877 17.1877 67.6524 0.6628128 CC(N)[C@](C)(I)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6628128 0.6628
+09:33:36 <INFO> Sampled SMILES CC(=O)Nc1cccccc1 failed to sanitize.
+09:33:36 <INFO> Sampled SMILES O=CsN[C@@H](CO)C(=O)Nc1ccccc1 failed to sanitize.
+09:33:36 <INFO> Sampled SMILES CC(=O)Nc1ccccc(N=O)c1 failed to sanitize.
+09:33:36 <INFO> Sampled SMILES Cn1oc(N)c2c1CCC(Nc1ccccc1)=N2 failed to sanitize.
+09:33:36 <INFO> Score: 0.25 Agent NLL: 12.32 Valid:  75% Step: 2
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 2.0849 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 20.6839 21.5577 27.5111 0.3833507 C[B][C@](C)(O)C(=N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3833507 0.3834
+ | 2.0849 1.9050 -1.9050 0.0000000 CC(=O)Nc1ccccc1 2 CC(=O)Nc1ccccc1 0.0000000 0.6228
+ | 23.3309 23.4145 29.1579 0.4107220 [B][P+](S)CNC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4107220 0.4107
+ | 19.3463 19.7964 74.8070 0.7390890 C[SiH](/C=C\N)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7390890 0.7391
+ | 6.3126 6.0293 -6.0293 0.0000000 CC(=O)Nc1cccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 12.4692 12.5332 32.3134 0.3503642 CC(=O)N[B]NNc1ccccc1 1 CC(=O)Nc1ccccc1 0.3503642 0.3504
+ | 2.0849 1.9050 -1.9050 0.0000000 CC(=O)Nc1ccccc1 2 CC(=O)Nc1ccccc1 0.0000000 0.6228
+ | 16.4540 16.3309 75.8577 0.7202234 CC1CC(NC(=O)Nc2ccccc2)=N1 1 CC(=O)Nc1ccccc1 0.7202234 0.7202
+ | 21.7995 21.8109 -21.8109 0.0000000 O=CsN[C@@H](CO)C(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+09:33:37 <INFO> Sampled SMILES nC(=O)Nc1ccccc1c1ncc(F)c(F)n1 failed to sanitize.
+09:33:37 <INFO> Sampled SMILES CC(=F)Nc1ccccc1 failed to sanitize.
+09:33:38 <INFO> Score: 0.39 Agent NLL: 17.24 Valid:  69% Step: 3
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 17.6654 17.1091 66.5623 0.6536823 S=C(Nc1ccccc1)c1ccccc1I 1 CC(=O)Nc1ccccc1 0.6536823 0.6537
+ | 20.1922 19.5552 -19.5552 0.0000000 [C]=NCC(=O)Nc1ccccc1)=C(C)C#N 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 14.2578 15.0067 72.2474 0.6816731 N=[P+](F)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6816731 0.6817
+ | 13.6011 13.3809 58.4725 0.5613547 C=C(C)[C@@H](C=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5613547 0.5614
+ | 13.4208 13.1485 46.1690 0.4634181 C/C(CCl)=N/NC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4634181 0.4634
+ | 20.6755 20.5753 78.1331 0.7711594 CC(=S)C(=O)Nc1ccccc1C(C)O 1 CC(=O)Nc1ccccc1 0.7711594 0.7712
+ | 2.2417 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 30.0447 29.6402 -29.6402 0.0000000 nC(=O)Nc1ccccc1c1ncc(F)c(F)n1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 42.4105 43.1489 -43.1489 0.0000000 CC3C(C)(O)C(C)(O)C(O)=[N+](C)C(C(=O)Nc2ccccc2)C1(C)O 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 13.1916 12.7967 80.5660 0.7293961 CCC(=O)NC(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7293961 0.7294
+09:33:38 <INFO> Sampled SMILES F[CH]Nc1cccccc1 failed to sanitize.
+09:33:38 <INFO> Score: 0.37 Agent NLL: 18.04 Valid:  69% Step: 4
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 20.1706 20.1522 80.4286 0.7857879 CC(=O)C(=O)Cc1[nH]cnc1Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7857879 0.7858
+ | 13.3402 14.1766 29.9778 0.3449561 CC([C@@H](C)O)=[N+]([O-])C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3449561 0.3450
+ | 18.1335 18.0354 -18.0354 0.0000000 F[CH]Nc1cccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 17.9580 18.0816 33.0786 0.3996892 ClC1N[C@H]1Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3996892 0.3997
+ | 27.3175 28.6310 -28.6310 0.0000000 O=C([C@@H]I)Nc1ccccc1)=[P+]([O-])Br 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 17.0918 16.7910 72.8139 0.7000376 [C]#[Si]C(Nc1ccccc1)=C(C)C 1 CC(=O)Nc1ccccc1 0.7000376 0.7000
+ | 16.0160 15.6646 61.4988 0.6028386 O=C(C(Cl)Br)N(Cl)c1ccccc1 1 CC(=O)Nc1ccccc1 0.6028386 0.6028
+ | 31.8082 32.0528 -32.0528 0.0000000 CC(=O)6C1=C(Nc1ccccc1)C2=C(C)N(C)N=C2 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 13.1077 12.7005 -12.7005 0.0000000 C=NC=C(C)Nc1ccccc1)C(C)=O 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 2.3996 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+09:33:39 <INFO> Sampled SMILES CC(=O)NC1=N(NC(=O)Nc2ccccc2)CC1 failed to sanitize.
+09:33:39 <INFO> Sampled SMILES O=C1NOO1C(=O)Nc1ccccc1 failed to sanitize.
+09:33:39 <INFO> Sampled SMILES [B]=[C@H](Nc1ccccc1)NC(C)=O failed to sanitize.
+09:33:39 <INFO> Score: 0.45 Agent NLL: 18.07 Valid:  69% Step: 5
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 22.2576 22.2949 -22.2949 0.0000000 CC(=O)NC1=N(NC(=O)Nc2ccccc2)CC1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 19.9499 20.0672 82.8821 0.8042913 CC(=O)Nc1oc(C)nc1[Si]c1ccccc1 1 CC(=O)Nc1ccccc1 0.8042913 0.8043
+ | 17.8893 18.3168 -18.3168 0.0000000 O=C1NOO1C(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 19.8351 23.3190 39.0909 0.4875777 O=C(CO)O[P+](=O)O 1 CC(=O)Nc1ccccc1 0.4875777 0.4876
+ | 11.8107 11.4416 68.2767 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 19.6276 21.6200 40.3027 0.4837711 C[Si]OP(O)C(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4837711 0.4838
+ | 15.2573 15.7520 37.6729 0.4173820 CC(N)C(=NC#N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4173820 0.4174
+ | 30.8712 31.4048 84.9590 0.9090922 COS(=NC(=O)C1=CCCC1)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.9090922 0.9091
+ | 14.5682 15.4489 86.4531 0.7961095 C/C(Nc1ccccc1)=C(/C)C(=O)N=S 1 CC(=O)Nc1ccccc1 0.7961095 0.7961
+ | 15.9094 17.6644 85.0005 0.8020692 C[Se](O)=[As]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8020692 0.8021
+09:33:40 <INFO> Sampled SMILES CC(=O)Nn1c([P+](Cl)=S)cc(Nc2ccccc2)nc1C failed to sanitize.
+09:33:40 <INFO> Sampled SMILES Cs[Si]C(=S)C(=O)Nc1ccccc1 failed to sanitize.
+09:33:40 <INFO> Sampled SMILES CC(=O)N[C@@H](=O)NONc1ccccc1 failed to sanitize.
+09:33:40 <INFO> Score: 0.47 Agent NLL: 16.88 Valid:  75% Step: 6
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 34.9308 34.8702 -34.8702 0.0000000 CC(=O)Nn1c([P+](Cl)=S)cc(Nc2ccccc2)nc1C 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 20.0629 21.7122 -21.7122 0.0000000 Cs[Si]C(=S)C(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 20.0189 21.3685 74.2639 0.7471288 CN1C[C@@H](C(=O)Nc2ccccc2)N[Se]1 1 CC(=O)Nc1ccccc1 0.7471288 0.7471
+ | 19.5511 19.1017 -19.1017 0.0000000 CC(=O)N[C@@H](=O)NONc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 15.8044 16.7800 -16.7800 0.0000000 C[C@@H](S)OC(=O)Nc1ccccc1)=S 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 16.0056 16.4620 65.6681 0.6416416 O=C(CC(S)(Br)Br)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6416416 0.6416
+ | 21.0526 22.0601 29.1690 0.4002271 CC(O[N-])=C(I)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4002271 0.4002
+ | 14.6641 15.6804 26.4919 0.3294711 CC(=O)N[C@@H](N)C(=N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3294711 0.3295
+ | 12.2752 13.7559 82.1079 0.7489358 CC(=[Se])[CH]Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7489358 0.7489
+ | 13.2225 12.7681 81.5574 0.7369182 C[C](C)c1ccccc1NC(C)=O 1 CC(=O)Nc1ccccc1 0.7369182 0.7369
+09:33:41 <INFO> Score: 0.60 Agent NLL: 16.92 Valid:  94% Step: 7
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 9.8602 10.4200 85.3609 0.7482882 CC(=[Se])C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7482882 0.7483
+ | 13.4807 13.0909 84.5559 0.7628659 C[C@H](CCl)CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7628659 0.7629
+ | 14.8679 15.1211 60.7261 0.5925562 C=C(Nc1ccccc1)OP(=C)=O 1 CC(=O)Nc1ccccc1 0.5925562 0.5926
+ | 24.0226 27.0413 33.8376 0.4756165 C[SH](=O)=S(=O)=[O+][B]OC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4756165 0.4756
+ | 15.1858 15.6147 63.4425 0.6176342 C/C(CN=C=S)=C(/C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6176342 0.6176
+ | 20.1051 20.0368 80.4711 0.7852177 C[n+]1ccn(NC(=O)Nc2ccccc2)c1Cl 1 CC(=O)Nc1ccccc1 0.7852177 0.7852
+ | 17.6338 19.8830 78.1030 0.7655157 CC(C=CN)[C@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7655157 0.7655
+ | 15.1253 15.8579 84.6089 0.7848970 C[C@@H]1C[C@H](N)[C@@H](C(=O)Nc2ccccc2)O1 1 CC(=O)Nc1ccccc1 0.7848970 0.7849
+ | 25.4497 26.0262 -26.0262 0.0000000 4/C(C=O)=C(C)\N=C(/N)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 20.8764 21.1828 64.0860 0.6661627 C=C(Cl)C(Br)=C(Nc1ccccc1)OC 1 CC(=O)Nc1ccccc1 0.6661627 0.6662
+09:33:41 <INFO> Score: 0.63 Agent NLL: 16.47 Valid: 100% Step: 8
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 18.6178 21.6621 48.7739 0.5502817 COC(O)SC(C)=O 1 CC(=O)Nc1ccccc1 0.5502817 0.5503
+ | 14.0259 16.3996 66.0545 0.6441723 CC(PN)=C(N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6441723 0.6442
+ | 15.5337 16.3989 67.7942 0.6577584 C/C(=C\C(=N)C(C)N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6577584 0.6578
+ | 21.1535 19.8619 86.6436 0.8320748 CCOC1C=C(Nc2ccccc2)CCC1 1 CC(=O)Nc1ccccc1 0.8320748 0.8321
+ | 19.2780 18.9895 51.4932 0.5506466 O=C(Nc1ccccc1)C1C(=O)OC[C@@H]1O 1 CC(=O)Nc1ccccc1 0.5506466 0.5506
+ | 14.2609 13.9994 74.0316 0.6877426 CC[C](C=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6877426 0.6877
+ | 12.4378 12.9274 78.7249 0.7160333 O=[P+]OC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7160333 0.7160
+ | 20.7865 24.5318 37.7703 0.4867354 CP(N=NC(=O)Nc1ccccc1)SI 1 CC(=O)Nc1ccccc1 0.4867354 0.4867
+ | 17.5068 17.1919 21.8247 0.3048175 CC(C(=O)O)C(=NO)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3048175 0.3048
+ | 13.2008 14.4389 83.5228 0.7653250 CC(=CN[Se])Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7653250 0.7653
+09:33:42 <INFO> Sampled SMILES S[c]BC(=O)Nc1ccccc1 failed to sanitize.
+09:33:42 <INFO> Sampled SMILES C=[P+](F)=C(C)Nc1ccccc1 failed to sanitize.
+09:33:42 <INFO> Score: 0.51 Agent NLL: 17.08 Valid:  81% Step: 9
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 18.1351 20.5583 -20.5583 0.0000000 S[c]BC(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 21.1576 21.5263 83.0934 0.8173420 CC(C(=O)Nc1ccccc1)[Si](C)(C)C[Si](C)(C)O 1 CC(=O)Nc1ccccc1 0.8173420 0.8173
+ | 14.6958 16.3214 -16.3214 0.0000000 C=[P+](F)=C(C)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 14.9714 15.9332 83.5755 0.7774123 CO[C@@H](C)PC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7774123 0.7774
+ | 15.5682 19.7338 49.6594 0.5421342 CC(=O)NC(C)CP 1 CC(=O)Nc1ccccc1 0.5421342 0.5421
+ | 13.1010 14.1685 70.9730 0.6651676 CC(C[SiH3])Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6651676 0.6652
+ | 14.4571 14.8037 73.5936 0.6906042 CC[N+](C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6906042 0.6906
+ | 26.0880 31.7998 59.9657 0.7169176 CC(C)P(=O)(C(=O)O)S(C)(=O)=O 1 CC(=O)Nc1ccccc1 0.7169176 0.7169
+ | 11.4958 11.3039 81.5552 0.7254619 C/C(F)=C(\F)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7254619 0.7255
+ | 10.0571 9.6216 70.3082 0.6244512 CNC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6244512 0.6245
+09:33:43 <INFO> Sampled SMILES Cc1c2c(nn1C(=O)Nc1ccccc1)N=CC=2 failed to sanitize.
+09:33:43 <INFO> Sampled SMILES CC(=O)Nc1ccc[N]=2CPC(=O)N=C21 failed to sanitize.
+09:33:43 <INFO> Score: 0.49 Agent NLL: 17.78 Valid:  88% Step: 10
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 20.9616 20.5377 -20.5377 0.0000000 Cc1c2c(nn1C(=O)Nc1ccccc1)N=CC=2 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 14.9675 18.0046 72.5549 0.7074959 CC(Nc1ccccc1)=[SiH][N+](C)C 1 CC(=O)Nc1ccccc1 0.7074959 0.7075
+ | 14.7556 16.0983 57.6091 0.5758387 CC[C@@H](N=CN)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5758387 0.5758
+ | 19.1447 19.0214 27.1962 0.3610754 C/C(O)=C(C=O)/C(C)=C(\C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3610754 0.3611
+ | 17.7213 18.1051 53.8520 0.5621642 CO[Si](C=O)CNc1ccccc1 1 CC(=O)Nc1ccccc1 0.5621642 0.5622
+ | 22.1579 23.7403 83.6544 0.8390213 CC(=O)C(C=CBr)n1ccc2ccccc21 1 CC(=O)Nc1ccccc1 0.8390213 0.8390
+ | 11.1855 11.6634 27.8495 0.3086945 CC(=O)C(=[N+]=N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3086945 0.3087
+ | 24.2235 28.9958 46.3180 0.5883889 CC/C(=C(\C)I)P(=O)(OC)OC 1 CC(=O)Nc1ccccc1 0.5883889 0.5884
+ | 15.4777 15.2195 60.6056 0.5923836 CC(=Nn1ccnn1)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5923836 0.5924
+ | 19.2662 31.3705 7.6025 0.3044764 CC(=O)[C@@H](NC=O)O[Si] 1 CC(=O)Nc1ccccc1 0.3044764 0.3045
+09:33:43 <INFO> Sampled SMILES CC(#N)[B]C(=O)Nc1ccccc1 failed to sanitize.
+09:33:44 <INFO> Score: 0.46 Agent NLL: 16.94 Valid:  75% Step: 11
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 23.2007 23.5634 58.7302 0.6429191 B#C[C@]([CH])(N)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6429191 0.6429
+ | 31.4642 36.0194 -36.0194 0.0000000 CS5(C)[C@@H](C=C(C)C)N1O 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 15.2158 14.7254 73.7681 0.6913555 NC1CN(C(=O)Nc2ccccc2)C1 1 CC(=O)Nc1ccccc1 0.6913555 0.6914
+ | 16.6984 17.0699 58.1548 0.5876928 COP(O)C(=C=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5876928 0.5877
+ | 22.8389 21.7147 75.0760 0.7561776 CSC(=O)Nc1cc[n+](Cl)cc1 1 CC(=O)Nc1ccccc1 0.7561776 0.7562
+ | 3.2039 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 23.3477 24.8355 59.3883 0.6579980 [C]=C(Cl)c1[nH]c(C)nc1C 1 CC(=O)Nc1ccccc1 0.6579980 0.6580
+ | 16.4846 19.7973 86.7302 0.8322461 O=C(C[Si])[Te]Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8322461 0.8322
+ | 9.6188 11.1567 72.2454 0.6515786 C[C@H](I)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6515786 0.6516
+ | 15.1611 16.5776 61.3569 0.6088633 C[SH](O)CNc1ccccc1 1 CC(=O)Nc1ccccc1 0.6088633 0.6089
+09:33:44 <INFO> Sampled SMILES NSC(=O)Nc1ccccc1[c]F failed to sanitize.
+09:33:44 <INFO> Score: 0.43 Agent NLL: 18.17 Valid:  81% Step: 12
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 15.1144 16.5767 60.9760 0.6058809 CB(PCl)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6058809 0.6059
+ | 28.4844 35.0509 30.9812 0.5158761 CC1C=C2N=C[N+](C)(C)CC2N1 1 CC(=O)Nc1ccccc1 0.5158761 0.5159
+ | 20.3217 25.8752 9.6109 0.2772347 C=C(S)O/N=C(\C)Cl 1 CC(=O)Nc1ccccc1 0.2772347 0.2772
+ | 14.6627 15.7222 -15.7222 0.0000000 COONC(C)=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 10.0827 9.9131 75.3221 0.6658994 CC(=O)NC(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6658994 0.6659
+ | 17.6006 21.9294 42.7233 0.5050990 CC/C(OC)=C(/C)F 1 CC(=O)Nc1ccccc1 0.5050990 0.5051
+ | 13.3073 12.5354 89.4029 0.7963928 CC(=O)OS(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7963928 0.7964
+ | 18.9602 17.3632 -17.3632 0.0000000 NSC(=O)Nc1ccccc1[c]F 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 11.4248 11.4848 50.6348 0.4853095 C[SH]=C([O])Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4853095 0.4853
+ | 20.1080 22.8539 63.0925 0.6714565 O=C(CC1C=NC(Br)C1)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6714565 0.6715
+09:33:45 <INFO> Sampled SMILES CC#Nn1c(C)c(Nc2ccccc2)c(=O)[nH]c1=O failed to sanitize.
+09:33:45 <INFO> Score: 0.48 Agent NLL: 16.55 Valid:  88% Step: 13
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 14.7975 22.2114 30.4776 0.4116330 CP/C(=C\I)C(C)=O 1 CC(=O)Nc1ccccc1 0.4116330 0.4116
+ | 13.7690 13.9612 80.8316 0.7405686 C/C=C\OCC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7405686 0.7406
+ | 24.2816 23.1120 -23.1120 0.0000000 CC#Nn1c(C)c(Nc2ccccc2)c(=O)[nH]c1=O 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 11.0143 11.5080 80.6091 0.7196651 CC=[P+](C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7196651 0.7197
+ | 20.8886 22.2017 70.7588 0.7262538 CB(C)CCCC(Nc1ccccc1)C(C)=O 1 CC(=O)Nc1ccccc1 0.7262538 0.7263
+ | 13.3604 13.5556 34.6147 0.3763304 N=C(N)NC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3763304 0.3763
+ | 17.5798 27.5595 13.3443 0.3195605 CC(CON)=NP 1 CC(=O)Nc1ccccc1 0.3195605 0.3196
+ | 28.4325 38.5857 39.6591 0.6112878 CC(NC(=O)C(C)COPI)=[PH](C)C 1 CC(=O)Nc1ccccc1 0.6112878 0.6113
+ | 19.4736 26.9484 41.4642 0.5344738 O=C(Cl)S/C(Cl)=C(\Cl)I 1 CC(=O)Nc1ccccc1 0.5344738 0.5345
+ | 14.7964 13.5651 76.6866 0.7050915 O=C(Nc1ccccc1)[C@@H]1CCN1 1 CC(=O)Nc1ccccc1 0.7050915 0.7051
+09:33:45 <INFO> Score: 0.45 Agent NLL: 16.56 Valid:  88% Step: 14
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 20.3061 29.4241 17.0684 0.3632223 C[C@H](CO)NN[C@@H](C)C(N)=O 1 CC(=O)Nc1ccccc1 0.3632223 0.3632
+ | 9.7951 18.5342 42.4993 0.4768241 CC(=O)/C=C(\C)I 1 CC(=O)Nc1ccccc1 0.4768241 0.4768
+ | 12.8406 19.3726 54.1517 0.5744087 CC(=O)N[C@@H](C)C(C)=O 1 CC(=O)Nc1ccccc1 0.5744087 0.5744
+ | 19.9229 20.5726 -20.5726 0.0000000 CC(=1CC1[Se])Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 21.8765 28.5116 18.6139 0.3681680 C[C@@]1(N)C(=S)N[C@@H]1O 1 CC(=O)Nc1ccccc1 0.3681680 0.3682
+ | 14.4225 20.9426 49.3289 0.5489963 COP(=O)(OC)OC 1 CC(=O)Nc1ccccc1 0.5489963 0.5490
+ | 19.6575 27.9909 31.6040 0.4655849 [CH]=C(C)N[SH]=O 1 CC(=O)Nc1ccccc1 0.4655849 0.4656
+ | 24.2852 30.3796 -30.3796 0.0000000 CC(==S)[Ge](C)(C)F 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 15.7087 17.9107 63.9451 0.6394987 C[C@H](Cl)POC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6394987 0.6395
+ | 19.5575 30.3896 12.7373 0.3369286 CC(=CCS)C=[N+](C)C 1 CC(=O)Nc1ccccc1 0.3369286 0.3369
+09:33:46 <INFO> Score: 0.54 Agent NLL: 14.47 Valid:  88% Step: 15
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 10.4103 12.6165 85.1788 0.7640256 CC(C)[C@H](N)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7640256 0.7640
+ | 14.1654 14.9554 70.9691 0.6712854 CC(B=C=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6712854 0.6713
+ | 10.4000 11.8674 95.5817 0.8394468 C[Te]OC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8394468 0.8394
+ | 12.9969 13.1789 95.7203 0.8507743 C=C(I)CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8507743 0.8508
+ | 11.7693 12.7922 40.3920 0.4155012 CNC(=N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4155012 0.4155
+ | 14.6701 17.2554 36.0537 0.4164771 CC(N=CS)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4164771 0.4165
+ | 22.1553 23.6776 -23.6776 0.0000000 [nH]O)ONc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 12.5222 18.6330 26.5108 0.3526856 C=C(C)C(=O)I 1 CC(=O)Nc1ccccc1 0.3526856 0.3527
+ | 18.9340 25.0808 32.6811 0.4512650 CC(=O)NC(CC#N)OC#N 1 CC(=O)Nc1ccccc1 0.4512650 0.4513
+ | 10.8054 11.9148 87.4726 0.7764642 C[C]1[CH][CH][CH][C]1C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7764642 0.7765
+09:33:47 <INFO> Sampled SMILES O=C(Nc1c[nH][nH]2nnnc1-2)OC1C=CC1 failed to sanitize.
+09:33:47 <INFO> Sampled SMILES CC(=O)(I)#P(O)(O)[O+]=[Si-] failed to sanitize.
+09:33:47 <INFO> Score: 0.44 Agent NLL: 19.84 Valid:  75% Step: 16
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 10.9119 18.2793 19.7306 0.2969520 C=[N+](C)C(C)=O 1 CC(=O)Nc1ccccc1 0.2969520 0.2970
+ | 29.7050 36.6274 -36.6274 0.0000000 C[Si][C@H]2[C@H]1CC[C@H]2C 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 10.9449 18.1947 26.2848 0.3474962 C=[SH](=C)C(C)=O 1 CC(=O)Nc1ccccc1 0.3474962 0.3475
+ | 30.8907 30.7544 11.5108 0.3301963 CN[C@H](O)[C@@](C)(C#N)[C@H](I)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3301963 0.3302
+ | 20.1770 23.7419 55.6061 0.6199062 CSC1C(N)=CC1NC(C)=O 1 CC(=O)Nc1ccccc1 0.6199062 0.6199
+ | 31.5534 41.1258 26.3647 0.5272696 C=C(O[C@H]1C=CC(=O)OC1)C(C)C(C)C 1 CC(=O)Nc1ccccc1 0.5272696 0.5273
+ | 19.2459 19.8411 91.4476 0.8694436 C[Te](N=S)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8694436 0.8694
+ | 31.3354 40.5723 -40.5723 0.0000000 O=C(Nc1c[nH][nH]2nnnc1-2)OC1C=CC1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 10.8036 12.6238 81.2169 0.7331300 COP(O)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7331300 0.7331
+ | 31.0043 42.1507 -42.1507 0.0000000 CC(=O)(I)#P(O)(O)[O+]=[Si-] 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+09:33:47 <INFO> Score: 0.50 Agent NLL: 14.88 Valid: 100% Step: 17
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 15.7022 21.9588 32.0133 0.4216570 CC(=O)C(F)=C(C)C[Si] 1 CC(=O)Nc1ccccc1 0.4216570 0.4217
+ | 12.6774 21.4278 40.7658 0.4858877 C/C(P)=C(\C)Br 1 CC(=O)Nc1ccccc1 0.4858877 0.4859
+ | 21.1107 27.8664 31.4451 0.4633706 CO/C(NC(C)=O)=C1\CC1I 1 CC(=O)Nc1ccccc1 0.4633706 0.4634
+ | 8.9766 18.7231 42.3290 0.4769693 CC(=O)C(C)=[Se] 1 CC(=O)Nc1ccccc1 0.4769693 0.4770
+ | 3.6243 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 14.4845 22.3616 45.7163 0.5318586 CO[PH](O)=NC(C)=O 1 CC(=O)Nc1ccccc1 0.5318586 0.5319
+ | 8.0490 9.6724 71.5403 0.6344744 C[B]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6344744 0.6345
+ | 11.6093 12.7872 78.4295 0.7126300 C=C(Nc1ccccc1)C(C)N 1 CC(=O)Nc1ccccc1 0.7126300 0.7126
+ | 18.2745 25.2487 45.6678 0.5540344 CN=[SH](C)(Cl)NC(C)=O 1 CC(=O)Nc1ccccc1 0.5540344 0.5540
+ | 14.0137 16.5545 38.1343 0.4272563 CCC(N=[N+]=[N-])Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4272563 0.4273
+09:33:48 <INFO> Sampled SMILES C#N/C(C)=C(/C)Nc1ccccc1 failed to sanitize.
+09:33:48 <INFO> Score: 0.40 Agent NLL: 15.46 Valid:  88% Step: 18
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 21.6748 21.5714 36.7067 0.4552977 CSC(N)=NOCc1ccccc1 1 CC(=O)Nc1ccccc1 0.4552977 0.4553
+ | 14.4098 14.7117 -14.7117 0.0000000 C#N/C(C)=C(/C)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 19.4225 23.4172 34.6277 0.4534757 CNC(C)(Cl)CCl 1 CC(=O)Nc1ccccc1 0.4534757 0.4535
+ | 15.2190 16.5448 84.5272 0.7896252 CC1C2CCC(C2)N1C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7896252 0.7896
+ | 13.8471 13.9379 36.3810 0.3931165 FN=C(Cl)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3931165 0.3931
+ | 13.2292 22.3764 27.1121 0.3866284 O=C(Cl)[C@@H](Cl)I 1 CC(=O)Nc1ccccc1 0.3866284 0.3866
+ | 18.3185 18.6780 53.5028 0.5639121 O[S+](Cl)C(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5639121 0.5639
+ | 13.0012 23.7869 8.7658 0.2543178 CC(=O)[N+](C)(O)O 1 CC(=O)Nc1ccccc1 0.2543178 0.2543
+ | 13.4425 20.2984 22.4193 0.3337314 CC(=O)N[C@@H](C)/C(C)=N/O 1 CC(=O)Nc1ccccc1 0.3337314 0.3337
+ | 21.4648 21.8680 -21.8680 0.0000000 C5OCC1(C)OC(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+09:33:48 <INFO> Sampled SMILES O=[C@@H](Cl)C(I)Br failed to sanitize.
+09:33:49 <INFO> Score: 0.47 Agent NLL: 16.52 Valid:  81% Step: 19
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 13.7116 16.9384 72.6905 0.7002259 CC(Nc1ccccc1)SCN 1 CC(=O)Nc1ccccc1 0.7002259 0.7002
+ | 21.8510 35.3514 22.5640 0.4524639 CC(O)=[C]C(O)C=C(C)C 1 CC(=O)Nc1ccccc1 0.4524639 0.4525
+ | 12.0142 13.8418 89.6206 0.8082999 CC(F)COC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8082999 0.8083
+ | 12.9422 17.0681 78.3686 0.7455990 CC(Nc1ccccc1)C(C)(C)O 1 CC(=O)Nc1ccccc1 0.7455990 0.7456
+ | 14.5301 14.7037 -14.7037 0.0000000 CC(=O)[C@H](C)F)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 15.0606 18.2845 56.7538 0.5862365 CCCC=C(C)Br 1 CC(=O)Nc1ccccc1 0.5862365 0.5862
+ | 11.4683 20.8011 59.9285 0.6306997 CC(=O)N[C@H](C)C(C)[C@H](C)O 1 CC(=O)Nc1ccccc1 0.6306997 0.6307
+ | 18.9208 28.7815 26.2307 0.4297823 CC(N)=CC(=O)CI 1 CC(=O)Nc1ccccc1 0.4297823 0.4298
+ | 15.3525 20.8596 8.3852 0.2284749 S=C(Cl)OS 1 CC(=O)Nc1ccccc1 0.2284749 0.2285
+ | 25.6928 34.8291 54.4267 0.6973114 FP(Cl)OP(=S)(Cl)Br 1 CC(=O)Nc1ccccc1 0.6973114 0.6973
+09:33:49 <INFO> Score: 0.46 Agent NLL: 14.68 Valid:  81% Step: 20
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 26.2327 38.4004 -38.4004 0.0000000 CC([SiH]=[Si])C(O)C(C)=C(C)C)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 8.0102 17.5251 20.2983 0.2954947 CC(=O)/C(C)=N\O 1 CC(=O)Nc1ccccc1 0.2954947 0.2955
+ | 12.0952 12.3707 -12.3707 0.0000000 O=C(O)Nc1ccccc1)OP 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 10.8884 12.7075 61.1144 0.5767340 COSNC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5767340 0.5767
+ | 13.5373 21.2898 42.9400 0.5017953 CC(=O)C1[C@H](C)[C@H]1C 1 CC(=O)Nc1ccccc1 0.5017953 0.5018
+ | 17.9330 22.6370 49.2203 0.5613851 O=C(O)C1(Cl)C=CC=C1 1 CC(=O)Nc1ccccc1 0.5613851 0.5614
+ | 21.5027 26.6107 19.4606 0.3599316 C[Si]PN([O])NC(C)=O 1 CC(=O)Nc1ccccc1 0.3599316 0.3599
+ | 6.4092 8.2150 70.4669 0.6147023 O=C(P)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6147023 0.6147
+ | 17.5682 22.2571 57.5328 0.6233586 CC(Nc1ccccc1)S[PH](C)(C)C 1 CC(=O)Nc1ccccc1 0.6233586 0.6234
+ | 18.6910 25.6449 60.9919 0.6768499 CC(=O)NC[Si](N)(C(C)C)C(C)C 1 CC(=O)Nc1ccccc1 0.6768499 0.6768
+09:33:50 <INFO> Score: 0.45 Agent NLL: 14.20 Valid:  81% Step: 21
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 21.0709 29.7496 -29.7496 0.0000000 C(Br)=C\C(Cl)Br)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 12.5462 13.0158 72.2900 0.6664515 C[B]/C=C(/C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6664515 0.6665
+ | 22.0780 23.0564 39.9531 0.4922614 C/C(CCc1ccc(Br)cc1)=N/O 1 CC(=O)Nc1ccccc1 0.4922614 0.4923
+ | 14.1234 21.0756 21.2309 0.3305194 [C]=NN=C(C)C 1 CC(=O)Nc1ccccc1 0.3305194 0.3305
+ | 4.1493 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 13.8418 17.9024 43.6537 0.4809072 [O]C(=O)CBr 1 CC(=O)Nc1ccccc1 0.4809072 0.4809
+ | 13.8464 22.4671 45.7025 0.5325749 CC(=O)C(C=N)C(C)N 1 CC(=O)Nc1ccccc1 0.5325749 0.5326
+ | 19.1168 18.8871 -18.8871 0.0000000 O=7CCC(=S)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 12.6776 13.6362 64.2297 0.6083273 [C]C#CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6083273 0.6083
+ | 7.0804 10.0581 76.1467 0.6734755 CPC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6734755 0.6735
+09:33:51 <INFO> Score: 0.52 Agent NLL: 13.70 Valid:  88% Step: 22
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 12.7926 18.9768 18.2557 0.2908786 NC(O)O 1 CC(=O)Nc1ccccc1 0.2908786 0.2909
+ | 9.8492 14.0764 77.6029 0.7162443 C[C@H](O)[C@@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7162443 0.7162
+ | 6.8526 8.2294 78.9262 0.6809034 C[CH]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6809034 0.6809
+ | 14.5201 16.1271 57.1731 0.5726585 CNC[C@@H](N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5726585 0.5727
+ | 17.3601 19.1861 46.9653 0.5168076 O=C(C[P+][B]I)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5168076 0.5168
+ | 14.4344 24.8684 30.4935 0.4325148 CC(=O)[As][S+](C)C 1 CC(=O)Nc1ccccc1 0.4325148 0.4325
+ | 35.3548 60.4344 -60.4344 0.0000000 CC(O/C=C\C=C\N)=NCS(C)(=O)=O)=C(C)C 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 14.3291 20.8352 61.8880 0.6462749 CC(=O)OP(=O)(O)Br 1 CC(=O)Nc1ccccc1 0.6462749 0.6463
+ | 9.9674 11.6030 74.4168 0.6720293 C/C(=C\N)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6720293 0.6720
+ | 18.3989 28.7061 -28.7061 0.0000000 CC([Si])=C(C)CO)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+09:33:51 <INFO> Score: 0.59 Agent NLL: 11.90 Valid: 100% Step: 23
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 12.5996 20.6727 35.8446 0.4415419 C=C/C(N)=C(/C)C(C)=O 1 CC(=O)Nc1ccccc1 0.4415419 0.4415
+ | 12.4561 16.4723 71.7298 0.6890785 C[C@@H]1N[C@@H]1[C@@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6890785 0.6891
+ | 14.5602 20.0725 53.2871 0.5731218 C=CC(=O)N[C@H](C)C(C)=O 1 CC(=O)Nc1ccccc1 0.5731218 0.5731
+ | 11.1408 11.8773 84.5339 0.7532132 C[C](C)CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7532132 0.7532
+ | 13.8958 24.0466 51.0340 0.5865670 CC(=O)[S+]([O-])C(C)[C@@H](C)O 1 CC(=O)Nc1ccccc1 0.5865670 0.5866
+ | 11.0800 13.8763 36.0811 0.3902919 O=C[C@H](I)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3902919 0.3903
+ | 13.3317 24.7513 42.6035 0.5262096 COC(O)=[As]C 1 CC(=O)Nc1ccccc1 0.5262096 0.5262
+ | 16.3699 18.6321 61.5789 0.6266489 CC(C)n1cnc2ccccc21 1 CC(=O)Nc1ccccc1 0.6266489 0.6266
+ | 9.7938 12.4791 39.5297 0.4063188 N=C(Br)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4063188 0.4063
+ | 10.0423 13.3100 58.9528 0.5645528 INc1ccccc1 1 CC(=O)Nc1ccccc1 0.5645528 0.5646
+09:33:52 <INFO> Score: 0.61 Agent NLL: 12.03 Valid:  94% Step: 24
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 14.2668 19.1389 54.2208 0.5731228 CC(NC(=O)O)=C(F)F 1 CC(=O)Nc1ccccc1 0.5731228 0.5731
+ | 11.8548 14.7668 90.0782 0.8191015 CC([C@H](C)O)[C@H](C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8191015 0.8191
+ | 9.3329 11.2911 76.3632 0.6847993 C/C(=C/F)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6847993 0.6848
+ | 16.8328 18.6381 -18.6380 0.0000000 CC(C)=/[C@@H](C)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 10.8582 12.4020 81.8427 0.7362868 C=CN(C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7362868 0.7363
+ | 4.0326 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 18.1313 20.4120 79.1869 0.7781164 CC1=C(Nc2ccccc2)C(C)C(O)O1 1 CC(=O)Nc1ccccc1 0.7781164 0.7781
+ | 11.7859 14.3649 84.0361 0.7687579 C/C(Nc1ccccc1)=C(/C)C(C)N 1 CC(=O)Nc1ccccc1 0.7687579 0.7688
+ | 10.4307 13.5126 86.5860 0.7820199 COP(OC)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7820199 0.7820
+ | 12.5844 21.6744 28.3779 0.3910343 C[Si]C(I)C(C)=O 1 CC(=O)Nc1ccccc1 0.3910343 0.3910
+09:33:53 <INFO> Score: 0.66 Agent NLL: 13.11 Valid: 100% Step: 25
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 12.7500 14.4927 83.9083 0.7687579 C/C(Nc1ccccc1)=C(/C)C(C)N 1 CC(=O)Nc1ccccc1 0.7687579 0.7688
+ | 13.8987 19.1873 28.8539 0.3753217 CC(=O)NC(=N)C(C)=O 1 CC(=O)Nc1ccccc1 0.3753217 0.3753
+ | 17.2116 26.9606 52.0645 0.6173838 CS[C@@H](NC(C)=O)C(C)(C)N 1 CC(=O)Nc1ccccc1 0.6173838 0.6174
+ | 11.5495 13.3782 92.1109 0.8241337 CS[C@@H]1C[C@H]1C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8241337 0.8241
+ | 13.1348 15.0159 64.4259 0.6206386 CSC(O[Si])C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6206386 0.6206
+ | 11.8801 20.8419 32.5694 0.4172751 C[SH]=S(=O)=O 1 CC(=O)Nc1ccccc1 0.4172751 0.4173
+ | 6.7021 9.8020 72.0805 0.6397068 CC(=P)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6397068 0.6397
+ | 14.4897 16.1186 70.9687 0.6803698 [B]C(C)(C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6803698 0.6804
+ | 21.3583 25.7810 80.6432 0.8314392 CC(C[Si])=[As]CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8314392 0.8314
+ | 11.9623 14.5404 70.0926 0.6611954 C=CC(=O)Nc1ccccc1C 1 CC(=O)Nc1ccccc1 0.6611954 0.6612
+09:33:53 <INFO> Score: 0.57 Agent NLL: 10.74 Valid:  94% Step: 26
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 11.5794 12.8295 57.5577 0.5498996 O=C(Nc1ccccc1)[SiH2]Cl 1 CC(=O)Nc1ccccc1 0.5498996 0.5499
+ | 18.7507 20.1861 57.5342 0.6071898 [O][Si](O)(O)OC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6071898 0.6072
+ | 6.9181 10.7959 76.7532 0.6839778 CC(N)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6839778 0.6840
+ | 6.4430 8.2294 78.9262 0.6809034 C[CH]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6809034 0.6809
+ | 6.4430 8.2294 -8.2294 0.0000000 C[CH]C(=O)Nc1ccccc1 2 CC(=O)Nc1ccccc1 0.0000000 0.6809
+ | 16.4391 15.5697 -15.5697 0.0000000 CC[SiH3])C(=O)Nc1ccccc1 0 CC(=O)Nc1ccccc1 0.0000000 0.0000
+ | 11.0565 13.5549 88.0193 0.7935482 CC(C)(Br)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7935482 0.7935
+ | 18.5542 30.2065 44.4408 0.5831822 CS(C)(C)[Si](N)C(=O)O 1 CC(=O)Nc1ccccc1 0.5831822 0.5832
+ | 7.5338 11.1567 72.2454 0.6515786 C[C@H](I)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6515786 0.6516
+ | 6.3639 10.0581 76.1467 0.6734755 CPC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6734755 0.6735
+09:33:54 <INFO> Score: 0.56 Agent NLL: 13.43 Valid: 100% Step: 27
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 15.0211 14.5143 34.9732 0.3866214 NC(S)=C(C=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.3866214 0.3866
+ | 16.6052 19.2707 40.0085 0.4631193 COP(ONc1ccccc1)[Si]C 1 CC(=O)Nc1ccccc1 0.4631193 0.4631
+ | 10.6698 16.9802 48.7637 0.5136245 C/C=C\NC(C)=O 1 CC(=O)Nc1ccccc1 0.5136245 0.5136
+ | 10.1985 13.2921 63.0625 0.5965209 [B]=C(C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5965209 0.5965
+ | 10.3639 12.4600 77.1751 0.7002739 COC(O)=C(C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7002739 0.7003
+ | 8.6607 12.1281 77.1402 0.6974087 C[S+](Cl)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6974087 0.6974
+ | 7.3180 11.7215 86.0378 0.7637448 CC([Se])C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7637448 0.7637
+ | 7.5493 12.0201 74.0386 0.6723335 CSC(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6723335 0.6723
+ | 12.4027 14.5645 85.6841 0.7831928 CC[C@H](C)SC(=S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7831928 0.7832
+ | 14.9455 19.1965 22.8415 0.3284220 O=C=NCO 1 CC(=O)Nc1ccccc1 0.3284220 0.3284
+09:33:54 <INFO> Sampled SMILES CC(=F)OC(=O)Nc1ccccc1 failed to sanitize.
+09:33:54 <INFO> Score: 0.59 Agent NLL: 10.56 Valid:  94% Step: 28
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 14.9511 20.4079 26.6476 0.3676210 [C]=NC(C)=O 1 CC(=O)Nc1ccccc1 0.3676210 0.3676
+ | 7.7027 11.5229 74.4969 0.6720293 CC(=CN)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6720293 0.6720
+ | 7.1261 13.4138 49.4065 0.4907833 CC(S)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.4907833 0.4908
+ | 10.4123 13.5229 84.8208 0.7683099 CC1CNC(C(=O)Nc2ccccc2)C1 1 CC(=O)Nc1ccccc1 0.7683099 0.7683
+ | 14.4212 20.5501 46.0429 0.5202585 CC1=CCC(=C(C)C)N1 1 CC(=O)Nc1ccccc1 0.5202585 0.5203
+ | 10.0738 13.6969 61.5745 0.5880571 C[C]Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5880571 0.5881
+ | 3.7032 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 8.7810 12.5245 70.0802 0.6453486 BC(C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6453486 0.6453
+ | 8.7562 12.4808 78.6673 0.7120951 CC(S)CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7120951 0.7121
+ | 12.0122 16.1082 76.7574 0.7255118 CC(=O)Nc1ccccc1C(C)O 1 CC(=O)Nc1ccccc1 0.7255118 0.7255
+09:33:55 <INFO> Score: 0.61 Agent NLL: 12.37 Valid: 100% Step: 29
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 7.0152 9.3435 69.3651 0.6149110 [CH]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6149110 0.6149
+ | 10.5350 16.5462 73.7338 0.7053125 CC(Nc1ccccc1)P(C)O 1 CC(=O)Nc1ccccc1 0.7053125 0.7053
+ | 7.5491 14.0119 77.6674 0.7162443 C[C@@H](O)[C@@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7162443 0.7162
+ | 19.1391 20.5209 85.2057 0.8259892 CC(C)N=C(C#N)C(C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8259892 0.8260
+ | 8.2303 11.0494 53.7426 0.5061873 CC(=NCl)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5061873 0.5062
+ | 8.6323 11.4919 77.9059 0.6984202 CB(Cl)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6984202 0.6984
+ | 14.3579 15.5120 43.5264 0.4612372 O=C([C@@H](O)CO)N(O)c1ccccc1 1 CC(=O)Nc1ccccc1 0.4612372 0.4612
+ | 12.6737 13.1748 68.7893 0.6403447 [CH][SH](C)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6403447 0.6403
+ | 9.1654 14.0249 71.9508 0.6716853 C/C=C/[C@@H](C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6716853 0.6717
+ | 16.7405 19.9200 55.5388 0.5895225 C[Si](C)[PH]#[PH]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.5895225 0.5895
+09:33:55 <INFO> Score: 0.63 Agent NLL: 11.49 Valid: 100% Step: 30
+ | Agent Prior Target Score SMILES SMILES_state Input_SMILES QED QED (raw)
+ | 20.2166 29.4407 71.0928 0.7854176 C[C@H]1C[C@@H]1C[C@@H]1C[C@H]1Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7854176 0.7854
+ | 9.7766 11.5389 73.3102 0.6628835 CP=NC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6628835 0.6629
+ | 8.1410 10.9444 75.0877 0.6721259 C[S@@+]([O-])C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6721259 0.6721
+ | 19.8052 18.8431 58.9794 0.6079880 CC(=O)CC(=S)NC(C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6079880 0.6080
+ | 5.8420 10.6994 78.0467 0.6933296 CC(P)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6933296 0.6933
+ | 7.9064 10.7444 92.8421 0.8092695 C/C(Br)=C(\C)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8092695 0.8093
+ | 3.7123 1.9050 77.8133 0.6227995 CC(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.6227995 0.6228
+ | 11.2079 13.2871 92.0712 0.8231114 [CH3][Ge]([CH3])([CH3])[O]C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.8231114 0.8231
+ | 6.9375 10.7639 78.9130 0.7006011 C[C@H](Cl)C(=O)Nc1ccccc1 1 CC(=O)Nc1ccccc1 0.7006011 0.7006
+ | 16.4631 19.0445 75.6764 0.7400077 CC1=CC=C(Nc2ccccc2)CC1 1 CC(=O)Nc1ccccc1 0.7400077 0.7400
+09:33:56 <WARN> Maximum number of steps of 30 reached in stage 1. Terminating all stages.
+09:33:56 <INFO> Peak main memory usage: 1091.719 MiB
+09:33:56 <INFO> Finished REINVENT on 2026-11-03

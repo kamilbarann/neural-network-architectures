@@ -1,0 +1,53 @@
+{
+  "libinvent.prior": {
+    "keys": [
+      "decorator",
+      "metadata",
+      "model",
+      "model_type",
+      "version"
+    ],
+    "tensor_count": null,
+    "network_params": "",
+    "note": "Nested legacy checkpoint; parameter count not extracted."
+  },
+  "reinvent_pubchem.prior": {
+    "keys": [
+      "max_sequence_length",
+      "metadata",
+      "model_type",
+      "network",
+      "network_params",
+      "tokenizer",
+      "version",
+      "vocabulary"
+    ],
+    "tensor_count": 5880195,
+    "network_params": "{'dropout': 0.0, 'layer_size': 512, 'num_layers': 3, 'cell_type': 'lstm', 'embedding_layer_size': 256, 'layer_normalization': False}"
+  },
+  "mol2mol.prior": {
+    "keys": [
+      "model_type",
+      "version",
+      "vocabulary",
+      "max_sequence_length",
+      "network_parameter",
+      "network_state"
+    ],
+    "tensor_count": 20273863,
+    "network_params": ""
+  },
+  "linkinvent.prior": {
+    "keys": [
+      "max_sequence_length",
+      "metadata",
+      "model_type",
+      "network_parameter",
+      "network_state",
+      "version",
+      "vocabulary"
+    ],
+    "tensor_count": 23686180,
+    "network_params": ""
+  }
+}

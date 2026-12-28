@@ -1,0 +1,8 @@
+run_type = "sampling"
+device = "cpu"
+[parameters]
+model_file = "priors/reinvent_pubchem.prior"
+output_file = "tutorial_outputs/reinvent.csv"
+num_smiles = 16
+unique_molecules = false
+randomize_smiles = true

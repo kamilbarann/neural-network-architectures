@@ -1,0 +1,13 @@
+{
+  "family": "libinvent",
+  "steps": 30,
+  "samples": 96,
+  "batch": 16,
+  "seed_training": 42,
+  "seed_before": 101,
+  "seed_after": 202,
+  "condition": "*c1ccccc1",
+  "objective": "QED",
+  "device": "cpu",
+  "prior_sha256": "03e6cbe8a53e59a4ac3aa6728d041f1957bdd07b5eefdf2cfc5c8591036075af"
+}

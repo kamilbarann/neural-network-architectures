@@ -1,0 +1,13 @@
+{
+  "family": "linkinvent",
+  "steps": 30,
+  "samples": 96,
+  "batch": 16,
+  "seed_training": 42,
+  "seed_before": 101,
+  "seed_after": 202,
+  "condition": "c1ccccc1*|*c1ccncc1",
+  "objective": "QED",
+  "device": "cpu",
+  "prior_sha256": "3b8ac84f77c2c6b40f4c43aaf472f6d798ed906a37fbeb43f6648769b61f454b"
+}

@@ -1,0 +1,30 @@
+run_type = "staged_learning"
+device = "cpu"
+[parameters]
+prior_file = "priors/reinvent_pubchem.prior"
+agent_file = "priors/reinvent_pubchem.prior"
+summary_csv_prefix = "tutorial_outputs/production_rl"
+batch_size = 16
+randomize_smiles = true
+use_checkpoint = false
+[learning_strategy]
+type = "dap"
+sigma = 128
+rate = 0.0001
+[diversity_filter]
+type = "IdenticalMurckoScaffold"
+bucket_size = 25
+minscore = 0.4
+[[stage]]
+chkpt_file = "tutorial_outputs/agent.chkpt"
+termination = "simple"
+max_score = 1.0
+min_steps = 10
+max_steps = 10
+[stage.scoring]
+type = "geometric_mean"
+[[stage.scoring.component]]
+[stage.scoring.component.Qed]
+[[stage.scoring.component.Qed.endpoint]]
+name = "QED"
+weight = 1.0

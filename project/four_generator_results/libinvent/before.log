@@ -1,0 +1,77 @@
+09:32:45 <INFO> Reading run configuration from four_generator_results/libinvent/before.toml using format toml
+09:32:45 <INFO> Python version 3.11.15
+09:32:45 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:32:45 <INFO> PyTorch compiled with None
+09:32:45 <INFO> RDKit version 2026.09.1
+09:32:45 <INFO>
+09:32:45 <INFO> Set seed for all random generators to 101
+09:32:45 <INFO> Starting Sampling
+09:32:45 <ERRO> priors/libinvent.prior has invalid hash:
+{ 'comments': [],
+  'creation_date': 0,
+  'date_format': 'UNIX epoch',
+  'hash_id': '99944413c8f0b152c2bca0dca31aa6d3',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': '558e4fbd038c4b0ba67b03a025e657c4',
+  'model_id_format': 'uuid.uuid4 3.10.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': []}
+09:32:45 <INFO> Number of network parameters: 23,686,692
+09:32:45 <INFO> Network architecture:
+Decorator(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(38, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:32:45 <INFO> Using generator Libinvent
+09:32:45 <INFO> Writing sampled SMILES to CSV file four_generator_results/libinvent/before.csv
+09:32:45 <INFO> Sampling 96 SMILES from model priors/libinvent.prior
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(NC(C(c1n(C*)c(C(NCC(=O)NC(C(NCC(N)=O)=O)CNc2c3c(nc(C)n2C)CCc3c(N)nc(N)n2)=O)c(CCc2c(C(N)=NN=C(N)N)cccc2)c[n+]1C(c1c(C)cccc1)=O)N)(C)=O)c1c(CC(NC(C(O)=O)C(=O)O)=O)cccc1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: *c1nc(Nc2cc(N3C(CN(C)C(Cc4ccc4c(c4)NC(=CN5=CCN5C)N=CC4CCC(N)=NCC4C)=O)cccc3)C(=O)N=C(N)CN=Cc3onc-3n2)c(C)nc1N=C(N)N could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(N=Cc1c(C(F)F)nc2n1CCCCC2)(=C*)NNc1ncnc(NCC(C(N(C)C)=O)Cc2sccc2)s1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N(Cc1sc(-c2c(*)c(C#N)c(N)n2CC(C)C)ccc1NC(NN)=S)C(Nc1c(CC(=O)OC)cccc1)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: Brc1c(COC(=O)CN(C(C*)=O)CCNc2cc3c(cc2)c(C(Nc3c(OS(=O)(C(C)C)=O)n(C)nc3C)=O)cncn1)cccc1C(NC(c1c(N)c(OC)ncn1)N=CNC#C)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cc(C(C*)N)c(=O)c2c(c(C(NC(C)(CC(N(C)S(=O)(N(C)C)=O)=NC(CNC(Nc3ccccc3C#N)=O)=O)c3ccccc3[N+]([O-])=O)NNC(c3ccc4c(c3)NCCO4)=O)OCN=C(c3ccccc3)N)c1NC(=O)CO=CNCNNN=C*=NNNN could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(NCC(NCC*)=O)C(Nc1cccc2cccc(C(O)=O)c-2n1)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1CN(C(=O)C*)CCN1c1c(OCc2ccc(C(=O)NC(CSCc3cc(CN5CCCC3=O)C(=O)NNC(c3c(CC(=O)NN=C(N)N)sc3C)=O)ccc2C)=O)ccc1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: n1(C*)cccc(CNC(c2c(C(O)=O)c(C(N)=O)nc3c(N)ncnc2-3)=O)c1Nc1c(Cc2c(C)cccc2C)cccc1C(NC(C)C(NCc1cccc2ccccc21)=O)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(Nc1ncnc(N*)c1)C1CCN(C(=NC(C(=O)N2CCNCC2C(NCCC(NC)=O)=O)c2cc3c(cccc3)s2)=O)CC1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(N(c1ccccc1Cc1ccccc1*)Cc1c(N)ncnc1C)c1c(CNC(=O)NC(C)CCc2c3c(c(C)nn(C)c-33ncc(C(ON=C(c4ccccc4)Br)C)=O)ccc2=O)occ1N could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cn2c(N*)ncc(C(NNc3ccccc3[N+](=O)[O-])=S)c2c(NCc2ccc3c(c2)nc(C)c(C)n3)n1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: [N+](=O)(c1c(NC(C*)=O)n(C)nc1C)CC(NC(c1c(NCC(=O)Nc2c(CC(NS(c3ccc4c(oc(N(C)C)c4C)c(C)o3)(=O)=O)c3ccccc3)CCCC2)=O)cccc1)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(CO)ccccc1NC(=O)NS(=C(=Cc1c(*)nc(N)nc1N)CN1C(=O)CNCC1CC)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(-n2c(C)c(C*)c(C=NOCC(=O)N=Cc3c(C)ncnn3CN=C(c3c(=O)n(C)c(=O)n(C)c3N)N)n2)cccc1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N(S(c1ccc(Nc2c(C)c(*)n(CC(N3C4CNC(C4)C3)=O)c(CNC(c3ccccc3C(O)=O)=O)c2CC(N(C)C)=O)c(C)c1)(=O)=O)=C(N)NCCOCc1cc(C(N)=O)c(O)cc1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1ccccc1C(N(C(C(c1[nH]c(C*)c(C(NC(CCN=C(N)N)C(NC(C(=O)NN)C(c2ccccc2)S(=O)(=O)NCc2ccccc2)=O)C(=O)N)=CC(=O)C1CCN=C(N)N)=O)=O)c1c(CC(O)=O)cccc1)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cccc2n(C(CN3CCN(C(=O)C*)C(C4NC(C)CCC4)C=NC(Nc3ccc(Cl)cc3)=O)=O)c(N)nc12 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: *c1nc(N)nc(CNCc2c(CCSc3ccc(OCC(=O)N4C(C)(C)C(=O)N(C)C(C(Nc4ccccc4C(N)=NC#N)=NN=C(C)C#N)N=CN)CCC(NN=C=C)C3=O)c(N)cc2)c1CCc1c(N)c2ccccc2nc1N could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N1(Cc2c(*)n(CC(=O)NN=CNc3cccnc3CC(CNCc3c(OC)c(NC(N4N=CCCC4)=O)c(NC(N4C=NCC4c4c(=O)n(C)c(=NCc5c(Cl)n(C)c(-c5cccc(Br)c5OC)nn4)=N)N(c3c(C)CC)cc(CCC(O)=O)c(C(=O)NCC(N)=O)c3N)=O)CC2)Cc2c(N)cccc2)CCOCC1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c12c(C)c(OCC(N(CC*)CCOC)=O)c(=N)oc1cc(OCC(=O)NNCc1c(COCC(=O)N=C(Nc3cc4c(cc3)OCO5)C=NN=[N+]=N)c(OC(N)=O)cc1)cc2CCC(O)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(*)nnc(-c2ccc(CC(CC(N(C)C)CNCc3c(Br)cc4ccc(N)cc4o3)=O)c(N)n2)n1CCN(Cc1cc2c(cc1)NC(C)=CC2)C could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: NC(=O)c1c(C)c(*)cnc1C(Nc1cn(CC(F)(F)F)nc1C(N1CC(N)C(NC(=O)COCc2cccc3ccccc(=O)c--3c2=O)C(N(CCNC(=O)CNC(=O)C)CC(C(O)=O)N)=N1)=O)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(N1CCN(*)CC1)(c1c(CNC(=O)c2c(C)c[n+](CCc3sccc3C)c(Cc3c4c(c(OCc5c(CCN5CCCCNC5=C)scc5)cc(C#N)c4)c(C(NN=Cc4c(CO)cc3)CCC4)=O)c2)nc(NC(=O)CN)nc1OC)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1CC(Cc2ccc(*)cc2)CCN1C(Cc1cc(C(Nc2c(C(N)C(N)=O)cc([N+]([O-])=O)c(N=CNCC#N)cc2)=O)c(N)cn1)=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N1C(C*)C(C(NC(CC)NC(=NC#N)Nc2ccc(C(OCCNc3sc4ccccc4nc3N)=O)c(OC)c2C#N)=O)NC1=O could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(CC(NC(=Nc1ncnc(-n2cccn2)c(*)c1N)N)c1ccccc1CN)NC(=NC(N(C(NCC(O)=O)=NC)Cn1ncc(C(N)=O)c1N)=O)C#N could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: O=C(C)Nc1nn(C*)c(C(NCCc2c3c(ccc(CN4CCCCNC4=N)o3)ccc2C)=O)n1 could not be converted
+09:32:46 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1ccc(C(C[N+](=CN*)=NN=C(N)N)COc2ccc(OCc3cc4c(cc(C)c(C)c4)o3)c(CCC(=O)N(C)C)c2C)cc1 could not be converted
+09:32:46 <INFO> Peak main memory usage: 867.047 MiB
+09:32:46 <INFO> Finished REINVENT on 2026-11-03

@@ -1,0 +1,48 @@
+09:33:22 <INFO> Reading run configuration from four_generator_results/linkinvent/after.toml using format toml
+09:33:22 <INFO> Python version 3.11.15
+09:33:22 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:22 <INFO> PyTorch compiled with None
+09:33:22 <INFO> RDKit version 2026.09.1
+09:33:22 <INFO>
+09:33:22 <INFO> Set seed for all random generators to 202
+09:33:22 <INFO> Starting Sampling
+09:33:22 <ERRO> four_generator_results/linkinvent/agent.chkpt has invalid hash:
+{ 'comments': ['prior from DOI:10.1039/D2DD00115B', 'RL', 'RL'],
+  'creation_date': 1764760392.5203488,
+  'date_format': 'UNIX epoch',
+  'hash_id': '395ff496161a3daa0d399a856af10449',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': 'def39561b58f4271a2b6adc4492527de',
+  'model_id_format': 'uuid.uuid4 3.12.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': [1793694798.843764, 1793694799.0247]}
+09:33:22 <INFO> Number of network parameters: 23,686,180
+09:33:22 <INFO> Network architecture:
+EncoderDecoder(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(37, 512)
+      (1): Dropout(p=0, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:33:22 <INFO> Using generator Linkinvent
+09:33:22 <INFO> Writing sampled SMILES to CSV file four_generator_results/linkinvent/after.csv
+09:33:22 <INFO> Sampling 96 SMILES from model four_generator_results/linkinvent/agent.chkpt
+09:33:22 <INFO> Peak main memory usage: 885.375 MiB
+09:33:22 <INFO> Finished REINVENT on 2026-11-03

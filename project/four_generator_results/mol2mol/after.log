@@ -1,0 +1,102 @@
+09:33:59 <INFO> Reading run configuration from four_generator_results/mol2mol/after.toml using format toml
+09:33:59 <INFO> Python version 3.11.15
+09:33:59 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:59 <INFO> PyTorch compiled with None
+09:33:59 <INFO> RDKit version 2026.09.1
+09:33:59 <INFO>
+09:33:59 <INFO> Set seed for all random generators to 202
+09:33:59 <INFO> Starting Sampling
+09:33:59 <INFO> four_generator_results/mol2mol/agent.chkpt has valid hash:
+{ 'comments': ['REINVENT4', 'RL'],
+  'creation_date': 1793694814.547403,
+  'date_format': 'UNIX epoch',
+  'hash_id': 'e91fb0f87f9a5efb0fd257c449d883d0',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': 'da7feb27a3fe40e2ba118c385e76bbd9',
+  'model_id_format': 'uuid.uuid4 3.11.15',
+  'origina_data_source': 'unknown',
+  'updates': [1793694836.123646]}
+09:33:59 <INFO> Number of network parameters: 17,713,863
+09:33:59 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+09:33:59 <INFO> Using generator Mol2Mol
+09:33:59 <INFO> Writing sampled SMILES to CSV file four_generator_results/mol2mol/after.csv
+09:33:59 <WARN> randomize_smiles was set to True but the model was not trained with randomized SMILES.  Setting randomize_smiles to False.
+09:33:59 <INFO> Sampling 96 SMILES from model four_generator_results/mol2mol/agent.chkpt
+09:34:01 <INFO> Sampled SMILES C=P(=O)(CC)Nc1ccccc1 failed to sanitize.
+09:34:01 <INFO> Peak main memory usage: 969.172 MiB
+09:34:01 <INFO> Finished REINVENT on 2026-11-03

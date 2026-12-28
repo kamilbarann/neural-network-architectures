@@ -1,0 +1,28 @@
+run_type = "staged_learning"
+device = "cpu"
+[parameters]
+prior_file = "priors/libinvent.prior"
+agent_file = "priors/libinvent.prior"
+summary_csv_prefix = "four_generator_results/libinvent/rl"
+batch_size = 16
+randomize_smiles = true
+use_checkpoint = false
+smiles_file = "four_generator_results/libinvent/input.smi"
+
+[learning_strategy]
+type = "dap"
+sigma = 128
+rate = 0.0001
+[[stage]]
+chkpt_file = "four_generator_results/libinvent/agent.chkpt"
+termination = "simple"
+max_score = 1.0
+min_steps = 30
+max_steps = 30
+[stage.scoring]
+type = "geometric_mean"
+[[stage.scoring.component]]
+[stage.scoring.component.Qed]
+[[stage.scoring.component.Qed.endpoint]]
+name = "QED"
+weight = 1.0

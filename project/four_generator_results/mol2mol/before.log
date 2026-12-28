@@ -1,0 +1,97 @@
+09:33:25 <INFO> Reading run configuration from four_generator_results/mol2mol/before.toml using format toml
+09:33:25 <INFO> Python version 3.11.15
+09:33:25 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:25 <INFO> PyTorch compiled with None
+09:33:25 <INFO> RDKit version 2026.09.1
+09:33:25 <INFO>
+09:33:25 <INFO> Set seed for all random generators to 101
+09:33:25 <INFO> Starting Sampling
+09:33:25 <WARN> priors/mol2mol.prior does not contain metadata
+09:33:25 <INFO> Number of network parameters: 17,713,863
+09:33:25 <INFO> Network architecture:
+EncoderDecoder(
+  (encoder): Encoder(
+    (layers): ModuleList(
+      (0-5): 6 x EncoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-1): 2 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (decoder): Decoder(
+    (layers): ModuleList(
+      (0-5): 6 x DecoderLayer(
+        (self_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (src_attn): MultiHeadedAttention(
+          (linears): ModuleList(
+            (0-3): 4 x Linear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (feed_forward): PositionwiseFeedForward(
+          (w_1): Linear(in_features=256, out_features=2048, bias=True)
+          (w_2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+        )
+        (sublayer): ModuleList(
+          (0-2): 3 x SublayerConnection(
+            (norm): LayerNorm()
+            (dropout): Dropout(p=0.1, inplace=False)
+          )
+        )
+      )
+    )
+    (norm): LayerNorm()
+  )
+  (src_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (tgt_embed): Sequential(
+    (0): Embeddings(
+      (lut): Embedding(455, 256)
+    )
+    (1): PositionalEncoding(
+      (dropout): Dropout(p=0.1, inplace=False)
+    )
+  )
+  (generator): Generator(
+    (proj): Linear(in_features=256, out_features=455, bias=True)
+  )
+)
+09:33:25 <INFO> Using generator Mol2Mol
+09:33:25 <INFO> Writing sampled SMILES to CSV file four_generator_results/mol2mol/before.csv
+09:33:25 <WARN> randomize_smiles was set to True but the model was not trained with randomized SMILES.  Setting randomize_smiles to False.
+09:33:25 <INFO> Sampling 96 SMILES from model priors/mol2mol.prior
+09:33:31 <INFO> Sampled SMILES CC(=O)Nc1cccccc1\c(N)=NC(C)=O failed to sanitize.
+09:33:31 <INFO> Sampled SMILES CCCC[C@H](F)c1c(C)c(Nc2ccccc2)[nH]c(C(=O)Nc2ccccc2)c1Br failed to sanitize.
+09:33:31 <INFO> Sampled SMILES O=C([Se])Nc1ccccc1[c]O failed to sanitize.
+09:33:31 <INFO> Sampled SMILES C[C@H](CO1CCOC(=O)C1)Nc1ccccc1 failed to sanitize.
+09:33:31 <INFO> Sampled SMILES CC(NC(=Cl)NO)=C(N)Nc1ccccc1 failed to sanitize.
+09:33:31 <INFO> Peak main memory usage: 1037.812 MiB
+09:33:31 <INFO> Finished REINVENT on 2026-11-03

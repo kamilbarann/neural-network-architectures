@@ -1,0 +1,9 @@
+run_type = "sampling"
+device = "cpu"
+[parameters]
+model_file = "priors/mol2mol.prior"
+output_file = "four_generator_results/mol2mol/before.csv"
+num_smiles = 96
+unique_molecules = false
+randomize_smiles = true
+smiles_file = "four_generator_results/mol2mol/input.smi"

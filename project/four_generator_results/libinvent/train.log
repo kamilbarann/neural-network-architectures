@@ -1,0 +1,551 @@
+09:32:49 <INFO> Reading run configuration from four_generator_results/libinvent/train.toml using format toml
+09:32:49 <INFO> Python version 3.11.15
+09:32:49 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:32:49 <INFO> PyTorch compiled with None
+09:32:49 <INFO> RDKit version 2026.09.1
+09:32:49 <INFO>
+09:32:49 <INFO> Set seed for all random generators to 42
+09:32:49 <INFO> Starting 1 stage of Reinforcement Learning
+09:32:49 <ERRO> priors/libinvent.prior has invalid hash:
+{ 'comments': [],
+  'creation_date': 0,
+  'date_format': 'UNIX epoch',
+  'hash_id': '99944413c8f0b152c2bca0dca31aa6d3',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': '558e4fbd038c4b0ba67b03a025e657c4',
+  'model_id_format': 'uuid.uuid4 3.10.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': []}
+09:32:49 <INFO> Number of network parameters: 23,686,692
+09:32:49 <INFO> Network architecture:
+Decorator(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(38, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:32:49 <ERRO> priors/libinvent.prior has invalid hash:
+{ 'comments': [],
+  'creation_date': 0,
+  'date_format': 'UNIX epoch',
+  'hash_id': '99944413c8f0b152c2bca0dca31aa6d3',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': '558e4fbd038c4b0ba67b03a025e657c4',
+  'model_id_format': 'uuid.uuid4 3.10.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': []}
+09:32:49 <INFO> Number of network parameters: 23,686,692
+09:32:49 <INFO> Network architecture:
+Decorator(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(38, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:32:49 <INFO> Using generator Libinvent
+09:32:49 <INFO> Prior read from priors/libinvent.prior
+09:32:49 <INFO> Agent read from priors/libinvent.prior
+09:32:49 <INFO> Input molecules/fragments read from file four_generator_results/libinvent/input.smi
+09:32:49 <INFO> Using reward strategy dap
+09:32:49 <INFO> Purging diversity filter memories after each stage
+09:32:49 <ERRO> Component reinvent_plugins.components.OpenEye.comp_rocs could not be imported: No module named 'openeye'
+09:32:49 <INFO> Registered scoring component GroupCount
+09:32:49 <INFO> Registered scoring component FragmentQed
+09:32:49 <INFO> Registered scoring component FragmentSlogP
+09:32:49 <INFO> Registered scoring component FragmentMolecularWeight
+09:32:49 <INFO> Registered scoring component FragmentTPSA
+09:32:49 <INFO> Registered scoring component FragmentDistanceMatrix
+09:32:49 <INFO> Registered scoring component FragmentNumAtomStereoCenters
+09:32:49 <INFO> Registered scoring component FragmentHBondAcceptors
+09:32:49 <INFO> Registered scoring component FragmentHBondDonors
+09:32:49 <INFO> Registered scoring component FragmentNumRotBond
+09:32:49 <INFO> Registered scoring component FragmentCsp3
+09:32:49 <INFO> Registered scoring component Fragmentnumsp
+09:32:49 <INFO> Registered scoring component Fragmentnumsp2
+09:32:49 <INFO> Registered scoring component Fragmentnumsp3
+09:32:49 <INFO> Registered scoring component FragmentEffectiveLength
+09:32:49 <INFO> Registered scoring component FragmentGraphLength
+09:32:49 <INFO> Registered scoring component FragmentLengthRatio
+09:32:49 <INFO> Registered scoring component FragmentNumHeavyAtoms
+09:32:49 <INFO> Registered scoring component FragmentNumHeteroAtoms
+09:32:49 <INFO> Registered scoring component FragmentNumRings
+09:32:49 <INFO> Registered scoring component FragmentNumAromaticRings
+09:32:49 <INFO> Registered scoring component FragmentNumAliphaticRings
+09:32:49 <INFO> Registered scoring component FragmentSlogP
+09:32:49 <INFO> Registered scoring component MatchingSubstructure
+09:32:49 <INFO> Registered scoring component MolVolume
+09:32:49 <INFO> Registered scoring component Qed
+09:32:49 <INFO> Registered scoring component LargestRingSize
+09:32:49 <INFO> Registered scoring component MolecularWeight
+09:32:49 <INFO> Registered scoring component GraphLength
+09:32:49 <INFO> Registered scoring component NumAtomStereoCenters
+09:32:49 <INFO> Registered scoring component HBondAcceptors
+09:32:49 <INFO> Registered scoring component HBondDonors
+09:32:49 <INFO> Registered scoring component NumRotBond
+09:32:49 <INFO> Registered scoring component Csp3
+09:32:49 <INFO> Registered scoring component numsp
+09:32:49 <INFO> Registered scoring component numsp2
+09:32:49 <INFO> Registered scoring component numsp3
+09:32:49 <INFO> Registered scoring component NumHeavyAtoms
+09:32:49 <INFO> Registered scoring component NumHeteroAtoms
+09:32:49 <INFO> Registered scoring component NumRings
+09:32:49 <INFO> Registered scoring component NumAromaticRings
+09:32:49 <INFO> Registered scoring component NumAliphaticRings
+09:32:49 <INFO> Registered scoring component SlogP
+09:32:49 <INFO> Registered scoring component LargestRingSize
+09:32:49 <INFO> Registered scoring component PMI
+09:32:49 <INFO> Registered scoring component RDKitDescriptors
+09:32:49 <INFO> Registered scoring component TanimotoSimilarity
+09:32:49 <INFO> Registered scoring component TanimotoDistance
+09:32:49 <INFO> Registered scoring component TPSA
+09:32:49 <INFO> Registered scoring component SAScore
+09:32:49 <ERRO> Component reinvent_plugins.components.comp_chemprop could not be imported: No module named 'chemprop'
+09:32:49 <ERRO> Component reinvent_plugins.components.comp_chemprop2 could not be imported: No module named 'chemprop'
+09:32:49 <INFO> Registered scoring component CustomAlerts
+09:32:49 <INFO> Registered scoring component DockStream
+09:32:49 <INFO> Registered scoring component ExternalProcess
+09:32:49 <INFO> Registered scoring component REST
+09:32:49 <INFO> Registered scoring component Icolos
+09:32:49 <INFO> Registered scoring component MMP
+09:32:49 <INFO> Registered scoring component Qptuna
+09:32:49 <INFO> Registered scoring component ReactionFilter
+09:32:49 <INFO> Registered scoring component RingPrecedence
+09:32:49 <INFO> Registered scoring component Maize
+09:32:49 <INFO> Registered scoring component SynthSense
+09:32:49 <INFO> Registered scoring component CAZP
+09:32:49 <INFO> Creating scoring component Qed
+09:32:49 <INFO> Writing tabular data for stage to four_generator_results/libinvent/rl_1.csv
+09:32:49 <INFO> Starting stage 1 <<<
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(*)c(NC(NNC(NC(CC)c2n(-c3ccc(OCCc4c4c(Br)c(N)c(CN5C(=O)N(N)CC4N=C(N)C)c(C)c3)=O)=NCc3c2c(N)c(O)c(N)c3)=O)=S)c(C)ccc1 could not be converted
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(Cn2nnc(*)n2)ccc(CNCc2c(C(NCc3c(C(=O)NNc4c(=O)c(CN=C=NCCCNC(C)=O)c(OCc4c(C#N)cccc4C#N)=C)c(CC)c(Br)c(=O)n3C)=C(C(=O)O)N)nc3c2OCOc3c(C(N)=O)N)c1CCC(N)=O could not be converted
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1(*)C(N)CN(C(NNCc2c(C(OC)=O)c(CNC(NCCC(N)=NC(Nc3ccccc3N=N)=O)C(NN)=C(C#N)N=C3NCCCNC3)NNNNN-=C1ccnc1)=NNCN=NNNNNN=N*NNNNNNNNNN*NNNNNNNNN*NN** could not be converted
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cccc(C(Nc2ccc(*)nc2SC(CNC(NN=Cc2ccc(C)c(CC(N)=O)c2CCc2c(OCC(N)=O)cccc2C(=O)Nc2c(C(=O)N)cc(CCCC[n+]3c(C(N)=O)c(C)cc(CCCc4nnn[nH]4)cc3CCC)c2)NCC(N)=O)=O)c(C)c1C(=O)O)=CC(=O)O could not be converted
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c2c(-c3c(OC)cccc3*)nnnc--2c(N)n(CCCCC(=O)N)c1C#Cc1ccccn1 could not be converted
+09:32:49 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(C(C*)NCC1(CN(S(=O)(Cc(=O)NO)=O)CC(c2cc(OC)c(OC)cc2)N)CCC(NC(=O)c2[nH]c(C)c(Cl)c(=O)c2Br)C1C#N)(=O)N1CCCC1C(N)=O could not be converted
+09:32:50 <INFO> Score: 0.22 Agent NLL: 75.97 Valid:  62% Step: 1
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 109.5738 98.1842 -98.1842 0.0000000 c1(*)c(NC(NNC(NC(CC)c2n(-c3ccc(OCCc4c4c(Br)c(N)c(CN5C(=O)N(N)CC4N=C(N)C)c(C)c3)=O)=NCc3c2c(N)c(O)c(N)c3)=O)=S)c(C)ccc1 0 c1([*])ccccc1 c1(*)c(NC(NNC(NC(CC)c2n(-c3ccc(OCCc4c4c(Br)c(N)c(CN5C(=O)N(N)CC4N=C(N)C)c(C)c3)=O)=NCc3c2c(N)c(O)c(N)c3)=O)=S)c(C)ccc1 0.0000000 0.0000
+ | 142.9034 138.8465 -138.8465 0.0000000 c1c(Cn2nnc(*)n2)ccc(CNCc2c(C(NCc3c(C(=O)NNc4c(=O)c(CN=C=NCCCNC(C)=O)c(OCc4c(C#N)cccc4C#N)=C)c(CC)c(Br)c(=O)n3C)=C(C(=O)O)N)nc3c2OCOc3c(C(N)=O)N)c1CCC(N)=O 0 c1([*])ccccc1 c1c(Cn2nnc(*)n2)ccc(CNCc2c(C(NCc3c(C(=O)NNc4c(=O)c(CN=C=NCCCNC(C)=O)c(OCc4c(C#N)cccc4C#N)=C)c(CC)c(Br)c(=O)n3C)=C(C(=O)O)N)nc3c2OCOc3c(C(N)=O)N)c1CCC(N)=O 0.0000000 0.0000
+ | 24.8398 22.9181 86.6640 0.8561099 O=C(Nc1nc(-c2ccccc2)cs1)C1CNC(=S)C1 1 c1([*])ccccc1 C1C(C(=O)Nc2scc(*)n2)CNC1=S 0.8561099 0.8561
+ | 147.6215 131.0890 -131.0890 0.0000000 C1(*)C(N)CN(C(NNCc2c(C(OC)=O)c(CNC(NCCC(N)=NC(Nc3ccccc3N=N)=O)C(NN)=C(C#N)N=C3NCCCNC3)NNNNN-=C1ccnc1)=NNCN=NNNNNN=N*NNNNNNNNNN*NNNNNNNNN*NN** 0 c1([*])ccccc1 C1(*)C(N)CN(C(NNCc2c(C(OC)=O)c(CNC(NCCC(N)=NC(Nc3ccccc3N=N)=O)C(NN)=C(C#N)N=C3NCCCNC3)NNNNN-=C1ccnc1)=NNCN=NNNNNN=N*NNNNNNNNNN*NNNNNNNNN*NN** 0.0000000 0.0000
+ | 141.3208 130.6996 -130.6996 0.0000000 c1cccc(C(Nc2ccc(*)nc2SC(CNC(NN=Cc2ccc(C)c(CC(N)=O)c2CCc2c(OCC(N)=O)cccc2C(=O)Nc2c(C(=O)N)cc(CCCC[n+]3c(C(N)=O)c(C)cc(CCCc4nnn[nH]4)cc3CCC)c2)NCC(N)=O)=O)c(C)c1C(=O)O)=CC(=O)O 0 c1([*])ccccc1 c1cccc(C(Nc2ccc(*)nc2SC(CNC(NN=Cc2ccc(C)c(CC(N)=O)c2CCc2c(OCC(N)=O)cccc2C(=O)Nc2c(C(=O)N)cc(CCCC[n+]3c(C(N)=O)c(C)cc(CCCc4nnn[nH]4)cc3CCC)c2)NCC(N)=O)=O)c(C)c1C(=O)O)=CC(=O)O 0.0000000 0.0000
+ | 49.2827 44.8489 -27.9433 0.1320748 COc1nc(NC(=O)C(=O)NC(C)CNS(=O)(=O)c2ccccc2OCc2ccccc2C(N)=O)c(C(N)=O)cc1-c1ccccc1 1 c1([*])ccccc1 c1c(*)c(OC)nc(NC(C(NC(C)CNS(=O)(c2c(OCc3ccccc3C(N)=O)cccc2)=O)=O)=O)c1C(N)=O 0.1320748 0.1321
+ | 22.5647 21.7563 52.8051 0.5825109 NC(=O)Cc1ccccc1Nc1nccc(NCCc2ccccc2)n1 1 c1([*])ccccc1 N(CC*)c1ccnc(Nc2c(CC(N)=O)cccc2)n1 0.5825109 0.5825
+ | 39.5361 39.9932 21.5866 0.4810918 Cc1sc(CC#Cc2nc(N)c(C#Cc3ccccc3)c(NC=O)n2)cc1CN(C)C 1 c1([*])ccccc1 c1(C#C*)c(N)nc(C#CCc2sc(C)c(CN(C)C)c2)nc1NC=O 0.4810918 0.4811
+ | 59.4187 59.4945 -53.2898 0.0484747 CNC(=Nc1nc(C)c(-c2ccccc2)c(C)n1)NCc1ccc(CCNC(=O)C(=O)NN=C(N)Nc2ccccc2C(N)=O)c(C)c1C(N)=O 1 c1([*])ccccc1 n1c(C)c(*)c(C)nc1N=C(NC)NCc1ccc(CCNC(C(=O)NN=C(N)Nc2c(C(N)=O)cccc2)=O)c(C)c1C(=O)N 0.0484747 0.0485
+ | 60.3989 54.2688 -54.2688 0.0000000 c1c2c(-c3c(OC)cccc3*)nnnc--2c(N)n(CCCCC(=O)N)c1C#Cc1ccccn1 0 c1([*])ccccc1 c1c2c(-c3c(OC)cccc3*)nnnc--2c(N)n(CCCCC(=O)N)c1C#Cc1ccccn1 0.0000000 0.0000
+09:32:50 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(C(Nc2c(*)ncc(Br)c2N)=O)cccs1 could not be converted
+09:32:50 <WARN> reinvent_plugins.normalizers.rdkit_smiles: Cc1ccc(CO)c(-n2c(=O)c(C(=N*)c3c(=O)n(C)c(=O)n(CCC)c3)n(Cc3cc(C#N)c(C#N)cc3)c2=O)c1 could not be converted
+09:32:50 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(*)c1cnc(N)c(C(Nc2c3c(ccn(Cc4ccccc4)c3=NN=CSC)=CC(=O)OCC)nc2)n1 could not be converted
+09:32:50 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(C(=O)c2cccc3c(=O)oc(*)nc3-c3n2CCCC4)ccc([N+]([O-])=O)cc1C(NNC(C1(N)c2c(cccc2)CCc2c1cccc2)=O)=O could not be converted
+09:32:51 <INFO> Score: 0.25 Agent NLL: 51.99 Valid:  75% Step: 2
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 39.4565 38.2531 23.1654 0.4798320 O=C(O)Cc1ccc(-c2csc(NC(=O)N3CCCN(C(=O)N4CCCN(c5ccccc5)CC4)CC3)n2)cc1 1 c1cc([*])ccc1 O=C(N1CCCN(*)CC1)N1CCN(C(Nc2scc(-c3ccc(CC(O)=O)cc3)n2)=O)CCC1 0.4798320 0.4798
+ | 22.9103 23.3476 95.9993 0.9323974 Cc1cc(NC(=O)N2CCN(CCc3ccccc3)CC2)cs1 1 c1cc([*])ccc1 N1(CC*)CCN(C(Nc2csc(C)c2)=O)CC1 0.9323974 0.9324
+ | 29.9281 27.9778 17.4617 0.3549957 Cc1oc2ccc(Nc3ccccc3NC(=O)Cc3ccccc3)c(Br)c2c1C 1 c1cc([*])ccc1 c1c(NC(C*)=O)c(Nc2ccc3oc(C)c(C)c3c2Br)ccc1 0.3549957 0.3550
+ | 26.3117 25.5266 57.5520 0.6490515 CNCc1csc(-c2cnc(N)c(CNc3ccccc3)n2)c1 1 c1cc([*])ccc1 *NCc1c(N)ncc(-c2scc(CNC)c2)n1 0.6490515 0.6491
+ | 27.2122 28.9022 -28.9022 0.0000000 c1c(C(Nc2c(*)ncc(Br)c2N)=O)cccs1 0 c1cc([*])ccc1 c1c(C(Nc2c(*)ncc(Br)c2N)=O)cccs1 0.0000000 0.0000
+ | 93.7890 91.7825 -90.2967 0.0116081 CC(C)NC(CCc1ccc(OCCCCSc2ccccc2)cc1C(C#N)CC(=O)NO)S(=O)(=O)N(C)CCCCc1nc(-c2ccccc2)nc2c(NN=N)c(C(C)C)ccc12 1 c1cc([*])ccc1 C(C)(c1ccc2c(nc(*)nc2CCCCN(C)S(=O)(=O)C(CCc2c(C(C#N)CC(NO)=O)cc(OCCCCSc3ccccc3)cc2)NC(C)C)c1NN=N)C 0.0116081 0.0116
+ | 62.6954 67.0203 -67.0203 0.0000000 Cc1ccc(CO)c(-n2c(=O)c(C(=N*)c3c(=O)n(C)c(=O)n(CCC)c3)n(Cc3cc(C#N)c(C#N)cc3)c2=O)c1 0 c1cc([*])ccc1 Cc1ccc(CO)c(-n2c(=O)c(C(=N*)c3c(=O)n(C)c(=O)n(CCC)c3)n(Cc3cc(C#N)c(C#N)cc3)c2=O)c1 0.0000000 0.0000
+ | 69.8217 61.4645 -50.9371 0.0822458 CN(C)Cc1coc(CNc2ccccc2)c1-c1ccc(C(=O)NCc2ccc(OCCc3nnc(NCc4ccccc4)c4[nH]c(=O)sc34)ccc2=O)cc1 1 c1cc([*])ccc1 c1(CN*)occ(CN(C)C)c1-c1ccc(C(NCc2ccc(OCCc3c4sc(=O)[nH]c4c(NCc4ccccc4)nn3)ccc2=O)=O)cc1 0.0822458 0.0822
+ | 17.0487 17.3071 89.3277 0.8330848 O=C1CCCC(Cc2ccccc2)N1Cc1ccccc1 1 c1cc([*])ccc1 c1ccccc1CN1C(C*)CCCC1=O 0.8330848 0.8331
+ | 65.5257 56.9373 -56.9373 0.0000000 C(*)c1cnc(N)c(C(Nc2c3c(ccn(Cc4ccccc4)c3=NN=CSC)=CC(=O)OCC)nc2)n1 0 c1cc([*])ccc1 C(*)c1cnc(N)c(C(Nc2c3c(ccn(Cc4ccccc4)c3=NN=CSC)=CC(=O)OCC)nc2)n1 0.0000000 0.0000
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: *Cn1c2c(c(=O)n(C)c(C(Nc3c4ccccc4cccc3)=O)c2=O)nc1 could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: n1ccc(-n2c(-c3cc(*)ccc3)cc(CC(N)CNCS(Nc3c(C)c(C)ccc3)(=O)=O)c(C(F)F)n2)c(CC(N)=O)c1 could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: CN(Cc1nnc(C*)o1)CC1(c2c(NC=N)c3c(cccc3)oc2=O)CCC(ON=CNc2c(Br)cc3c(C)n(C)nc3cc2)CC1 could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(*)nccc(-c2cc3c(cc2)ncc-3-c2sccc2)n1 could not be converted
+09:32:51 <INFO> Score: 0.48 Agent NLL: 32.54 Valid:  75% Step: 3
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 33.4053 35.2395 -35.2395 0.0000000 *Cn1c2c(c(=O)n(C)c(C(Nc3c4ccccc4cccc3)=O)c2=O)nc1 0 c1cc([*])ccc1 *Cn1c2c(c(=O)n(C)c(C(Nc3c4ccccc4cccc3)=O)c2=O)nc1 0.0000000 0.0000
+ | 13.6327 15.1145 74.4557 0.6997668 c1ccc(-c2cnc(-c3ccccc3)[nH]2)cc1 1 c1cc([*])ccc1 c1c(*)[nH]c(-c2ccccc2)n1 0.6997668 0.6998
+ | 18.6385 21.8823 75.5023 0.7608173 c1ccc(CNCc2nc(-c3ccccc3)cs2)cc1 1 c1cc([*])ccc1 N(Cc1ccccc1)Cc1nc(*)cs1 0.7608173 0.7608
+ | 25.9875 27.6363 51.2309 0.6161497 CCN(CC(C)NC(=O)Nc1nc(-c2ccccc2)cs1)c1ccccc1 1 c1cc([*])ccc1 CC(CN(CC)*)NC(Nc1scc(-c2ccccc2)n1)=O 0.6161497 0.6161
+ | 30.3913 33.5228 50.0553 0.6529535 O=C(NO)c1ccccc1CCC1CN(c2ccccc2)CS1 1 c1cc([*])ccc1 C(c1ccccc1CCC1SCN(*)C1)(NO)=O 0.6529535 0.6530
+ | 42.6507 42.0388 9.0260 0.3989437 COC(=O)c1ccccc1-c1cn(CCc2nc(N)c(=O)[nH]c2-c2ccccc2)c(N)n1 1 c1cc([*])ccc1 c1(*)[nH]c(=O)c(N)nc1CCn1c(N)nc(-c2c(C(OC)=O)cccc2)c1 0.3989437 0.3989
+ | 20.8191 20.2976 96.7694 0.9145863 CC(C)NC(=O)c1ccc(=O)n(Cc2ccccc2)n1 1 c1cc([*])ccc1 *Cn1nc(C(=O)NC(C)C)ccc1=O 0.9145863 0.9146
+ | 17.6704 17.2909 84.4745 0.7950419 O=C(Cc1ccccc1)NC1CCCNC1=S 1 c1cc([*])ccc1 N1CCCC(NC(=O)C*)C1=S 0.7950419 0.7950
+ | 18.5826 20.6994 72.0363 0.7244982 Nc1nccc2c1ncn2Cc1ccccc1 1 c1cc([*])ccc1 *Cn1cnc2c(N)nccc-12 0.7244982 0.7245
+ | 60.9031 60.8970 -60.8970 0.0000000 n1ccc(-n2c(-c3cc(*)ccc3)cc(CC(N)CNCS(Nc3c(C)c(C)ccc3)(=O)=O)c(C(F)F)n2)c(CC(N)=O)c1 0 c1cc([*])ccc1 n1ccc(-n2c(-c3cc(*)ccc3)cc(CC(N)CNCS(Nc3c(C)c(C)ccc3)(=O)=O)c(C(F)F)n2)c(CC(N)=O)c1 0.0000000 0.0000
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(Cc2nnc(-c3c(*)cnc(N*)n3)n(CCC(NS(N)(=O)=O)=O)c2)cccc1 could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: *c1[nH]c(CCNCc2sc3c(F)ccccc3nn-)c(=O)c2c(=O)[nH]1 could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1C(C*)Nc2c(ccccc2N)CNC1=O could not be converted
+09:32:51 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1N(c2ccnc(N*)nc2Cc2cccc3c(C(=O)NN(C)C)cccc32)CCC1 could not be converted
+09:32:51 <INFO> Score: 0.42 Agent NLL: 26.68 Valid:  75% Step: 4
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.8797 18.0061 69.2861 0.6819704 Nc1cc(F)ccc1-c1ccccc1 1 c1ccccc1[*] Nc1cc(F)ccc1* 0.6819704 0.6820
+ | 38.9485 39.8835 -39.8835 0.0000000 c1c(Cc2nnc(-c3c(*)cnc(N*)n3)n(CCC(NS(N)(=O)=O)=O)c2)cccc1 0 c1ccccc1[*] c1c(Cc2nnc(-c3c(*)cnc(N*)n3)n(CCC(NS(N)(=O)=O)=O)c2)cccc1 0.0000000 0.0000
+ | 53.3919 58.7007 -58.7007 0.0000000 *c1[nH]c(CCNCc2sc3c(F)ccccc3nn-)c(=O)c2c(=O)[nH]1 0 c1ccccc1[*] *c1[nH]c(CCNCc2sc3c(F)ccccc3nn-)c(=O)c2c(=O)[nH]1 0.0000000 0.0000
+ | 23.8917 25.6105 -25.6105 0.0000000 C1C(C*)Nc2c(ccccc2N)CNC1=O 0 c1ccccc1[*] C1C(C*)Nc2c(ccccc2N)CNC1=O 0.0000000 0.0000
+ | 9.9755 10.7746 85.5313 0.7523897 c1ccc(Nc2cnccn2)cc1 1 c1ccccc1[*] c1nccnc1N* 0.7523897 0.7524
+ | 12.5664 15.7913 101.6759 0.9177125 c1ccc(-c2csc(NCCN3CCOCC3)n2)cc1 1 c1ccccc1[*] n1c(*)csc1NCCN1CCOCC1 0.9177125 0.9177
+ | 11.6033 14.3202 88.4523 0.8029099 c1ccc(CCN2CCCNCC2)cc1 1 c1ccccc1[*] C1CCNCCN1CC* 0.8029099 0.8029
+ | 28.6573 28.2098 22.2656 0.3943390 O=C(Nc1ccc(-c2ccccc2)cn1)c1ccc(NCc2ccc3cccnc3n2)cn1 1 c1ccccc1[*] c1cc(C(=O)Nc2ccc(*)cn2)ncc1NCc1ccc2cccnc2n1 0.3943390 0.3943
+ | 33.1375 30.8423 -5.4444 0.1984215 COc1cc(CN(C)CCNC(Cc2ccccc2)=Nc2ccccn2)c([N+](=O)[O-])cc1OC 1 c1ccccc1[*] c1cccnc1N=C(C*)NCCN(C)Cc1cc(OC)c(OC)cc1[N+](=O)[O-] 0.1984215 0.1984
+ | 41.2130 42.9836 37.8465 0.6314847 Cc1scc(NC(C)C(=O)n2c(CNc3ccccc3)c[n+](C)c2C)c1C 1 c1ccccc1[*] O=C(n1c(CN*)c[n+](C)c1C)C(Nc1csc(C)c1C)C 0.6314847 0.6315
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1nccc(*)c1NC(CN1CC(CC(NCCN)=O)Nc2ccccc2n1)=O could not be converted
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(*)c(CNccc(CN)cc(OS(Nc2c(Nc3ccccn3)nc(N)c(*)n2)c(=O)Nc2ccncc2C)nc1C)ccc1 could not be converted
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1(C*)CN(Cc2c(-c3ccccc3NCc3ccccc3)n[nH]c2)Cccc1NCc1c(-c2sccc2)ocn1 could not be converted
+09:32:52 <INFO> Score: 0.51 Agent NLL: 27.84 Valid:  81% Step: 5
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 7.5859 7.2834 62.4710 0.5449566 FC(F)c1ccccc1 1 c1ccccc1[*] *C(F)F 0.5449566 0.5450
+ | 22.8078 26.0490 62.6824 0.6932136 Cc1sc(NCc2ccc(N)cc2)nc1Cc1ccccc1 1 c1ccccc1[*] C(*)c1c(C)sc(NCc2ccc(N)cc2)n1 0.6932136 0.6932
+ | 14.2727 17.4718 98.5055 0.9060730 CS(=O)(=O)Nc1ccc(-c2ccccc2)cc1 1 c1ccccc1[*] CS(=O)(Nc1ccc(*)cc1)=O 0.9060730 0.9061
+ | 10.4925 11.4505 67.2872 0.6151380 c1ccc(-c2ccno2)cc1 1 c1ccccc1[*] o1c(*)ccn1 0.6151380 0.6151
+ | 46.5591 45.6898 -0.5334 0.3527844 Cc1nc2c(N3CCCN(CC(N)=O)CC3)nc(-c3ccccc3)nc2nc1Nc1ccccc1N1CCOCC1 1 c1ccccc1[*] C(N1CCCN(c2nc(*)nc3nc(Nc4ccccc4N4CCOCC4)c(C)nc3-2)CC1)C(N)=O 0.3527844 0.3528
+ | 17.8201 15.8075 98.4408 0.8925652 c1ccc(Nc2ccnc(N3CCCNCC3)n2)cc1 1 c1ccccc1[*] n1c(N2CCNCCC2)nccc1N* 0.8925652 0.8926
+ | 30.5568 29.8531 15.2924 0.3526996 NC(=O)CC1CCNCC1NC(=O)c1ccncc1Nc1ccnc(Nc2ccccc2)n1 1 c1ccccc1[*] n1c(N*)nccc1Nc1cnccc1C(NC1CNCCC1CC(N)=O)=O 0.3526996 0.3527
+ | 37.8804 40.3308 -40.3308 0.0000000 c1nccc(*)c1NC(CN1CC(CC(NCCN)=O)Nc2ccccc2n1)=O 0 c1ccccc1[*] c1nccc(*)c1NC(CN1CC(CC(NCCN)=O)Nc2ccccc2n1)=O 0.0000000 0.0000
+ | 81.5845 73.8657 -73.8657 0.0000000 c1c(*)c(CNccc(CN)cc(OS(Nc2c(Nc3ccccn3)nc(N)c(*)n2)c(=O)Nc2ccncc2C)nc1C)ccc1 0 c1ccccc1[*] c1c(*)c(CNccc(CN)cc(OS(Nc2c(Nc3ccccn3)nc(N)c(*)n2)c(=O)Nc2ccncc2C)nc1C)ccc1 0.0000000 0.0000
+ | 44.3856 42.6737 38.0596 0.6307284 CC(C)n1c(CC(=O)C(=O)NCC#N)c(-c2ccccc2)n(C)c1=O 1 c1ccccc1[*] C(Cc1c(*)n(C)c(=O)n1C(C)C)(C(=O)NCC#N)=O 0.6307284 0.6307
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1c2ccccc2-c1c(*)nc(C(=O)Nc2ccccc2)cc1 could not be converted
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cnn(C(=O)C*)cc1=O could not be converted
+09:32:52 <INFO> Score: 0.54 Agent NLL: 22.57 Valid:  88% Step: 6
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 12.6959 14.2209 77.0499 0.7130529 CN(c1ccccc1)c1ccccn1 1 c1cccc([*])c1 c1cccc(N(C)*)n1 0.7130529 0.7131
+ | 32.6491 39.4977 -39.4977 0.0000000 C1c2ccccc2-c1c(*)nc(C(=O)Nc2ccccc2)cc1 0 c1cccc([*])c1 C1c2ccccc2-c1c(*)nc(C(=O)Nc2ccccc2)cc1 0.0000000 0.0000
+ | 23.7252 23.4849 85.6510 0.8526239 CN1CCN(C(=O)Nc2ccccc2)C(C(=O)NCCc2ccccc2)C1 1 c1cccc([*])c1 O=C(N1CCN(C)CC1C(NCC*)=O)Nc1ccccc1 0.8526239 0.8526
+ | 8.6408 14.4406 68.1450 0.6452002 c1ccc(Cc2ccccc2)cc1 1 c1cccc([*])c1 c1cccc(C*)c1 0.6452002 0.6452
+ | 43.8028 48.8096 -33.2827 0.1213036 NC(N)=NCc1cnc(CSc2ccc(-c3ccccc3)cc2OS(=O)(=O)O)n1Cc1cccs1 1 c1cccc([*])c1 c1(Cn2c(CSc3ccc(*)cc3OS(=O)(O)=O)ncc2CN=C(N)N)sccc1 0.1213036 0.1213
+ | 25.8943 22.0327 -22.0327 0.0000000 c1cnn(C(=O)C*)cc1=O 0 c1cccc([*])c1 c1cnn(C(=O)C*)cc1=O 0.0000000 0.0000
+ | 16.9125 18.9591 82.1672 0.7900497 O=c1ccnc(-c2ccccc2)n1Nc1ccccc1 1 c1cccc([*])c1 c1ccccc1Nn1c(*)nccc1=O 0.7900497 0.7900
+ | 14.1949 18.1847 81.8820 0.7817706 CC(c1ccccc1)n1nccc1N 1 c1cccc([*])c1 *C(C)n1nccc1N 0.7817706 0.7818
+ | 11.7488 15.5546 90.7603 0.8305852 O=C(Cc1ccccc1)Nc1ccccc1 1 c1cccc([*])c1 C(Nc1ccccc1)(=O)C* 0.8305852 0.8306
+ | 17.0750 18.5795 75.8940 0.7380738 CCCn1cnc(-c2ccccc2)n1 1 c1cccc([*])c1 n1c(*)ncn1CCC 0.7380738 0.7381
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1nccc2n(C*)ncc1-c1sccc1-c1ncccc1N=C could not be converted
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1ccc2c(c1)C(=O)c1cc3c(*)nnc--3-c1cc(C)cc2 could not be converted
+09:32:52 <WARN> reinvent_plugins.normalizers.rdkit_smiles: Cn1ccc(-c2ccc(*)cc2)c(N)n1 could not be converted
+09:32:52 <INFO> Score: 0.56 Agent NLL: 24.00 Valid:  81% Step: 7
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.9923 19.1105 100.6443 0.9355838 O=C(c1ccc(Cc2ccccc2)cc1)N1CCNCC1 1 c1ccc([*])cc1 C1CNCCN1C(c1ccc(C*)cc1)=O 0.9355838 0.9356
+ | 36.5707 35.0081 42.0670 0.6021498 O=C(NOc1ccc[nH]c1=O)c1csc(CNc2ccccc2)c1 1 c1ccc([*])cc1 *NCc1cc(C(NOc2ccc[nH]c2=O)=O)cs1 0.6021498 0.6021
+ | 32.7359 41.8365 -41.8365 0.0000000 c1nccc2n(C*)ncc1-c1sccc1-c1ncccc1N=C 0 c1ccc([*])cc1 c1nccc2n(C*)ncc1-c1sccc1-c1ncccc1N=C 0.0000000 0.0000
+ | 33.7337 38.8436 55.8801 0.7400287 NCCN1COCCNC(=O)COc2c(CNc3ccccc3)cccc21 1 c1ccc([*])cc1 c1(CN*)cccc2c1OCC(=O)NCCOCN2CCN 0.7400287 0.7400
+ | 11.5211 13.4371 87.7970 0.7908915 NC(=O)C1CCN(c2ccccc2)CC1 1 c1ccc([*])cc1 O=C(N)C1CCN(*)CC1 0.7908915 0.7909
+ | 27.4912 28.8929 77.3500 0.8300226 CC1CSCCC1(O)Cc1ccccc1 1 c1ccc([*])cc1 OC1(C*)CCSCC1C 0.8300226 0.8300
+ | 23.5720 24.4174 84.4343 0.8504038 CC(C)(C#N)CCn1cc(-c2ccccc2)ccc1=O 1 c1ccc([*])cc1 O=c1ccc(*)cn1CCC(C#N)(C)C 0.8504038 0.8504
+ | 43.3391 44.8290 -44.8290 0.0000000 c1ccc2c(c1)C(=O)c1cc3c(*)nnc--3-c1cc(C)cc2 0 c1ccc([*])cc1 c1ccc2c(c1)C(=O)c1cc3c(*)nnc--3-c1cc(C)cc2 0.0000000 0.0000
+ | 12.1901 16.2358 84.9682 0.7906564 Nc1cnc(CNc2ccccc2)cn1 1 c1ccc([*])cc1 c1c(CN*)ncc(N)n1 0.7906564 0.7907
+ | 8.0084 10.0766 70.7904 0.6317730 c1ccc(-c2ccncn2)cc1 1 c1ccc([*])cc1 c1cncnc1* 0.6317730 0.6318
+09:32:53 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N1CCCCc2c3c(cccc-3n1)c(*)cc2 could not be converted
+09:32:53 <INFO> Score: 0.70 Agent NLL: 15.36 Valid:  94% Step: 8
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 18.8646 26.8693 70.3633 0.7596301 Nc1c(NC(=O)c2ccccc2)csc1Cc1ccccc1 1 c1c([*])cccc1 c1cc(C(Nc2csc(C*)c2N)=O)ccc1 0.7596301 0.7596
+ | 10.1925 16.8717 81.8465 0.7712356 COCCN1CCC(c2ccccc2)CC1 1 c1c([*])cccc1 C1CN(CCOC)CCC1* 0.7712356 0.7712
+ | 9.7248 14.1530 86.6162 0.7872590 CNc1nc(-c2ccccc2)cs1 1 c1c([*])cccc1 *c1csc(NC)n1 0.7872590 0.7873
+ | 30.3962 34.8420 -34.8420 0.0000000 N1CCCCc2c3c(cccc-3n1)c(*)cc2 0 c1c([*])cccc1 N1CCCCc2c3c(cccc-3n1)c(*)cc2 0.0000000 0.0000
+ | 13.9972 18.0187 79.2982 0.7602890 NC1CCC(Cc2ccccc2)CC1 1 c1c([*])cccc1 NC1CCC(C*)CC1 0.7602890 0.7603
+ | 11.5717 15.6169 89.2242 0.8190706 O=C1CCNc2ccc(-c3ccccc3)cc2CN1 1 c1c([*])cccc1 C1CNc2ccc(*)cc2CNC1=O 0.8190706 0.8191
+ | 21.7434 21.5262 57.8232 0.6199177 CS(=O)(=O)NCCNC(=O)NCCc1ccccc1 1 c1c([*])cccc1 N(C(=O)NCC*)CCNS(=O)(C)=O 0.6199177 0.6199
+ | 19.0974 22.2347 59.5527 0.6389637 C(#Cc1ccnc(Cc2ccccc2)c1)c1ccccc1 1 c1c([*])cccc1 c1c(Cc2ccccc2)nccc1C#C* 0.6389637 0.6390
+ | 10.6774 14.1229 69.2854 0.6516278 NCCNc1ccccc1 1 c1c([*])cccc1 C(N*)CN 0.6516278 0.6516
+ | 9.3449 13.8798 75.3441 0.6970622 c1ccc(N2CCCNCC2)cc1 1 c1c([*])cccc1 C1N(*)CCCNC1 0.6970622 0.6971
+09:32:53 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1cc(*)cs1C#N could not be converted
+09:32:53 <INFO> Score: 0.63 Agent NLL: 15.84 Valid:  94% Step: 9
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 5.7743 9.0351 56.8539 0.5147578 CCc1ccccc1 1 c1([*])ccccc1 C(C)* 0.5147578 0.5148
+ | 14.6026 18.0685 83.7080 0.7951289 COc1ccc(OCCc2ccccc2)cc1OC 1 c1([*])ccccc1 c1c(OC)c(OC)ccc1OCC* 0.7951289 0.7951
+ | 50.0053 46.7069 35.7970 0.6445619 C=C1CC(N)N(C=NC=C2C=CC=CN2Cc2ccccc2)C(=O)CN1 1 c1([*])ccccc1 n1(C*)ccccc1=CN=CN1C(=O)CNC(=C)CC1N 0.6445619 0.6446
+ | 7.2178 7.2405 62.5139 0.5449566 FC(F)c1ccccc1 1 c1([*])ccccc1 C(F)(*)F 0.5449566 0.5450
+ | 8.0182 13.9344 78.0072 0.7182938 c1ccc(NC2CCNCC2)cc1 1 c1([*])ccccc1 *NC1CCNCC1 0.7182938 0.7183
+ | 9.1799 14.5487 63.4291 0.6092017 Cc1ccc(-c2ccccc2)cc1 1 c1([*])ccccc1 c1(C)ccc(*)cc1 0.6092017 0.6092
+ | 19.1457 21.1679 93.5690 0.8963819 CN(C)C(=O)NCc1cccc(-c2ccccc2)c1 1 c1([*])ccccc1 N(Cc1cccc(*)c1)C(N(C)C)=O 0.8963819 0.8964
+ | 19.5492 32.5760 65.2535 0.7642926 c1ccc(-c2ccc(-c3cccs3)n2CCN2CCNCC2)cc1 1 c1([*])ccccc1 C(n1c(-c2sccc2)ccc1*)CN1CCNCC1 0.7642926 0.7643
+ | 18.6377 26.0409 94.1525 0.9390108 Cc1ccc(-c2ccccc2)c(=O)n1CC1CCNCC1 1 c1([*])ccccc1 C1C(Cn2c(C)ccc(*)c2=O)CCNC1 0.9390108 0.9390
+ | 5.9608 8.7643 64.9513 0.5759032 CNc1ccccc1 1 c1([*])ccccc1 N(C)* 0.5759032 0.5759
+09:32:53 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1(*)ccc(OCCNCCc2csccc2N)cc1 could not be converted
+09:32:53 <INFO> Score: 0.68 Agent NLL: 15.70 Valid:  94% Step: 10
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 9.6766 13.8524 66.3210 0.6263546 c1ccc(-c2cncs2)cc1 1 c1ccccc1[*] c1ncsc1* 0.6263546 0.6264
+ | 7.1238 8.5992 61.7210 0.5493761 N#CCc1ccccc1 1 c1ccccc1[*] N#CC* 0.5493761 0.5494
+ | 24.0372 27.5919 41.3949 0.5389594 CCSCc1csc(NC(=N)NCCc2ccccc2)n1 1 c1ccccc1[*] C(NCC*)(Nc1scc(CSCC)n1)=N 0.5389594 0.5390
+ | 18.0628 24.2237 83.6446 0.8427209 c1ccc(N2CCCCCC2CN2CCOCC2)cc1 1 c1ccccc1[*] C1COCCN1CC1N(*)CCCCC1 0.8427209 0.8427
+ | 18.4741 24.6046 89.8374 0.8940778 c1ccc(CC2CNCCC2Nc2cccnc2)cc1 1 c1ccccc1[*] c1ncccc1NC1CCNCC1C* 0.8940778 0.8941
+ | 11.6108 16.9994 79.1159 0.7509004 N=c1sccn1Cc1ccccc1 1 c1ccccc1[*] C(n1ccsc1=N)* 0.7509004 0.7509
+ | 10.5552 8.8259 74.2354 0.6489160 c1ccc(-c2nnn[nH]2)cc1 1 c1ccccc1[*] n1nnc(*)[nH]1 0.6489160 0.6489
+ | 24.4500 29.9467 -29.9467 0.0000000 c1(*)ccc(OCCNCCc2csccc2N)cc1 0 c1ccccc1[*] c1(*)ccc(OCCNCCc2csccc2N)cc1 0.0000000 0.0000
+ | 5.9476 9.5914 86.7145 0.7523897 c1ccc(Nc2ccncn2)cc1 1 c1ccccc1[*] n1cnccc1N* 0.7523897 0.7524
+ | 16.0081 17.2731 75.8891 0.7278299 CNC(=O)CCNc1ccccc1 1 c1ccccc1[*] C(=O)(NC)CCN* 0.7278299 0.7278
+09:32:53 <INFO> Score: 0.69 Agent NLL: 14.77 Valid: 100% Step: 11
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 15.0439 22.8779 83.2498 0.8291220 Cc1scc(CNc2ccccc2)c1O 1 c1ccc([*])cc1 Cc1scc(CN*)c1O 0.8291220 0.8291
+ | 11.7254 18.7054 75.0498 0.7324618 c1ccc(CC23CCCN(CC2)CC3)cc1 1 c1ccc([*])cc1 C1N2CCC(C*)(CC2)CC1 0.7324618 0.7325
+ | 9.0636 12.7227 67.2741 0.6249753 OCCc1ccccc1 1 c1ccc([*])cc1 C(O)C* 0.6249753 0.6250
+ | 23.7042 24.7464 72.6929 0.7612444 CCC(CO)NC(=O)c1ccc(Nc2ccccc2)nc1 1 c1ccc([*])cc1 *Nc1ccc(C(NC(CO)CC)=O)cn1 0.7612444 0.7612
+ | 17.4586 22.8924 62.9771 0.6708555 c1ccc(CCN(Cc2ccccn2)c2ccccc2)cc1 1 c1ccc([*])cc1 c1ccccc1CCN(Cc1ncccc1)* 0.6708555 0.6709
+ | 11.8810 16.6432 74.2858 0.7103829 Nc1cncc(-c2ccccc2)n1 1 c1ccc([*])cc1 n1cc(*)nc(N)c1 0.7103829 0.7104
+ | 24.9538 29.8388 54.6712 0.6602340 O=C(Cc1ccccc1)N1Cc2ccccc2CCC1c1ccccc1 1 c1ccc([*])cc1 O=C(N1Cc2c(cccc2)CCC1c1ccccc1)C* 0.6602340 0.6602
+ | 13.6995 18.8737 57.1077 0.5936047 c1ccc(-c2nc3ccccc3o2)cc1 1 c1ccc([*])cc1 o1c(*)nc2c1cccc2 0.5936047 0.5936
+ | 5.4981 8.4868 67.0974 0.5905019 c1ccc(-c2ccccc2)cc1 1 c1ccc([*])cc1 c1ccccc1* 0.5905019 0.5905
+ | 7.0423 7.9534 50.7738 0.4588063 Cc1ccccc1 1 c1ccc([*])cc1 *C 0.4588063 0.4588
+09:32:54 <INFO> Score: 0.70 Agent NLL: 17.26 Valid: 100% Step: 12
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.2013 22.3437 76.7626 0.7742679 CN1CCC(c2ccccc2-c2ccccc2)CC1 1 c1cccc([*])c1 *c1ccccc1C1CCN(C)CC1 0.7742679 0.7743
+ | 32.0586 37.1727 41.3833 0.6137188 O=C(NN1C(=O)NCCCC(Cc2ccccc2)C1=O)C(=O)N1CCNCC1 1 c1cccc([*])c1 O=C(NN1C(=O)C(C*)CCCNC1=O)C(=O)N1CCNCC1 0.6137188 0.6137
+ | 8.4360 13.0294 67.1440 0.6263546 c1ccc(-c2cscn2)cc1 1 c1cccc([*])c1 n1cscc1* 0.6263546 0.6264
+ | 14.1173 13.6092 72.8857 0.6757410 N#Cc1nccnc1-c1ccccc1 1 c1cccc([*])c1 *c1c(C#N)nccn1 0.6757410 0.6757
+ | 18.8846 23.2799 75.8873 0.7747440 O=C(NCC1CCCN1)C1CCN(c2ccccc2)CCNC1 1 c1cccc([*])c1 N1CCCC1CNC(=O)C1CNCCN(*)CC1 0.7747440 0.7747
+ | 13.5525 20.4938 63.7765 0.6583618 OCCSCCNCCc1ccccc1 1 c1cccc([*])c1 C(NCC*)CSCCO 0.6583618 0.6584
+ | 9.8411 17.7065 78.1884 0.7491789 c1ccc(Nc2cccnc2)cc1 1 c1cccc([*])c1 n1cccc(N*)c1 0.7491789 0.7492
+ | 11.9757 16.8795 76.1800 0.7270276 CC1CN(c2ccccc2)C(C)CN1 1 c1cccc([*])c1 C1NC(C)CN(*)C1C 0.7270276 0.7270
+ | 10.5991 18.0460 72.3501 0.7062200 c1ccc(Nc2cccc3cccnc23)cc1 1 c1cccc([*])c1 n1c2c(N*)cccc2ccc1 0.7062200 0.7062
+ | 14.8108 20.5683 82.4507 0.8048363 c1ccc(N2CCCC2Cn2cncn2)cc1 1 c1cccc([*])c1 C(n1cncn1)C1CCCN1* 0.8048363 0.8048
+09:32:54 <INFO> Score: 0.72 Agent NLL: 17.29 Valid: 100% Step: 13
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 10.5450 12.7936 73.7051 0.6757708 CC(C(N)=O)c1ccccc1 1 c1cccc([*])c1 O=C(N)C(C)* 0.6757708 0.6758
+ | 6.5219 12.0560 73.0430 0.6648359 c1ccc(N2CCNCC2)cc1 1 c1cccc([*])c1 N1CCN(*)CC1 0.6648359 0.6648
+ | 22.2957 23.6101 94.5731 0.9233061 O=C1CN(C(=O)Cc2ccccc2)CCc2ccccc2N1 1 c1cccc([*])c1 c12c(cccc1)NC(=O)CN(C(=O)C*)CC2 0.9233061 0.9233
+ | 13.1900 15.5556 69.2217 0.6623224 c1ccc(Cc2ncc3ccccc3n2)cc1 1 c1cccc([*])c1 c1cccc2nc(C*)ncc12 0.6623224 0.6623
+ | 12.9730 19.2001 83.6422 0.8034551 O=C1c2ccccc2CN1CCc1ccccc1 1 c1cccc([*])c1 O=C1c2ccccc2CN1CC* 0.8034551 0.8035
+ | 22.0854 22.0455 72.1128 0.7356121 c1ccc(-c2cccc(Cc3ccn[nH]3)c2)cc1 1 c1cccc([*])c1 c1cn[nH]c1Cc1cccc(*)c1 0.7356121 0.7356
+ | 9.6862 12.6809 78.5766 0.7129493 Nc1ccc(-c2ccccc2)cn1 1 c1cccc([*])c1 c1cc(*)cnc1N 0.7129493 0.7129
+ | 15.2165 24.5028 80.9318 0.8237072 COc1ccc(NS(=O)(=O)NCCc2ccccc2)cc1 1 c1cccc([*])c1 *CCNS(=O)(=O)Nc1ccc(OC)cc1 0.8237072 0.8237
+ | 30.3537 34.2943 74.3610 0.8488692 CC(N)CC1CCN(C)C1CNc1ccccc1-c1ccccc1 1 c1cccc([*])c1 *c1ccccc1NCC1N(C)CCC1CC(N)C 0.8488692 0.8489
+ | 23.1148 29.8387 44.6198 0.5817073 OC(CSc1ncccn1)C1CCN(CCc2ccccc2)CCN1 1 c1cccc([*])c1 C1CN(CC*)CCNC1C(CSc1ncccn1)O 0.5817073 0.5817
+09:32:54 <INFO> Score: 0.76 Agent NLL: 15.26 Valid: 100% Step: 14
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 22.2041 25.3543 76.6512 0.7969176 O=C(O)c1cc(-c2ccccc2)nn1Cc1ccncc1 1 c1ccccc1[*] c1nccc(Cn2c(C(=O)O)cc(*)n2)c1 0.7969176 0.7969
+ | 21.4073 23.8811 94.6398 0.9259440 O=C(c1ncccc1-c1ccccc1)N1CCCCNCC1 1 c1ccccc1[*] C1CCNCCN(C(=O)c2ncccc2*)C1 0.9259440 0.9259
+ | 8.7645 10.5189 73.0170 0.6526245 c1ccc(Cn2ccnc2)cc1 1 c1ccccc1[*] c1cncn1C* 0.6526245 0.6526
+ | 20.6994 25.3517 67.6263 0.7263903 N#CCC(CN)NCCc1ccccc1 1 c1ccccc1[*] *CCNC(CC#N)CN 0.7263903 0.7264
+ | 13.6217 17.0962 84.5643 0.7942230 O=C(NCCc1ccccc1)C1CCCN1 1 c1ccccc1[*] *CCNC(C1NCCC1)=O 0.7942230 0.7942
+ | 8.7236 14.7707 83.5980 0.7685055 c1ccc(CCN2CCNCC2)cc1 1 c1ccccc1[*] N1(CC*)CCNCC1 0.7685055 0.7685
+ | 12.3819 18.0703 78.4449 0.7540248 c1ccc(CC2CCCCCN2)cc1 1 c1ccccc1[*] C1CCC(C*)NCC1 0.7540248 0.7540
+ | 22.2993 26.0255 73.3217 0.7761499 Nc1nc(CCCCN2CCCCC2Cc2ccccc2)cs1 1 c1ccccc1[*] C(N1CCCCC1C*)CCCc1nc(N)sc1 0.7761499 0.7761
+ | 6.5768 9.5559 56.3331 0.5147578 CCc1ccccc1 1 c1ccccc1[*] C(C)* 0.5147578 0.5148
+ | 19.1857 24.1117 90.7659 0.8974807 c1ccc(NC(c2ccccc2)N2CCCCCNCC2)cc1 1 c1ccccc1[*] c1ccccc1C(N1CCNCCCCC1)N* 0.8974807 0.8975
+09:32:54 <INFO> Score: 0.76 Agent NLL: 13.35 Valid: 100% Step: 15
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.2063 23.6604 82.6929 0.8308850 COc1ccccc1CCNC(C)Cc1ccccc1 1 c1c([*])cccc1 c1c(CCNC(C*)C)c(OC)ccc1 0.8308850 0.8309
+ | 22.7245 30.3724 75.3399 0.8258769 O=S(=O)(CCN1CCSCC1)NC1CCCN(c2ccccc2)C1 1 c1c([*])cccc1 N(C1CN(*)CCC1)S(=O)(=O)CCN1CCSCC1 0.8258769 0.8259
+ | 11.9968 17.8516 91.2609 0.8524415 O=C(Cc1ccccc1)NCCC1CCCCCN1 1 c1c([*])cccc1 N1CCCCCC1CCNC(=O)C* 0.8524415 0.8524
+ | 17.3577 20.7266 73.8809 0.7391210 c1ccc(-c2ccc(Nc3cccs3)nc2)cc1 1 c1c([*])cccc1 c1cc(Nc2sccc2)ncc1* 0.7391210 0.7391
+ | 7.2440 14.0982 91.9209 0.8282748 c1ccc(CN2CCN(c3ccccc3)CC2)cc1 1 c1c([*])cccc1 c1ccccc1CN1CCN(*)CC1 0.8282748 0.8283
+ | 15.8295 27.2348 68.1236 0.7449877 CCOCCCn1cc(-c2ccccc2)ccc1=O 1 c1c([*])cccc1 C(C)OCCCn1c(=O)ccc(*)c1 0.7449877 0.7450
+ | 10.5257 19.0531 71.5756 0.7080370 Nc1cscc1-c1ccccc1 1 c1c([*])cccc1 *c1cscc1N 0.7080370 0.7080
+ | 14.7380 15.5895 89.7013 0.8225846 O=C(O)Cn1ccnc1-c1ccccc1 1 c1c([*])cccc1 O=C(O)Cn1ccnc1* 0.8225846 0.8226
+ | 11.6500 18.0714 83.3346 0.7922340 Cc1ccccc1CNc1ccccc1 1 c1c([*])cccc1 c1(CN*)c(C)cccc1 0.7922340 0.7922
+ | 10.7044 19.1050 79.8346 0.7729661 c1ccc(CCOCCN2CCCNCC2)cc1 1 c1c([*])cccc1 N1CCCN(CCOCC*)CC1 0.7729661 0.7730
+09:32:55 <WARN> reinvent_plugins.normalizers.rdkit_smiles: N(CCCCCNCC*)Cc1ccc2c(occc-=c1)c2 could not be converted
+09:32:55 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(*)n1ccc[n+](CCC)c1N could not be converted
+09:32:55 <INFO> Score: 0.63 Agent NLL: 16.91 Valid:  88% Step: 16
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 8.4648 14.6263 81.8720 0.7538927 CN(CCc1ccccc1)Cc1ccccc1 1 c1ccc([*])cc1 c1ccccc1CN(C)CC* 0.7538927 0.7539
+ | 23.6208 25.7511 19.6245 0.3544972 CC(=O)Nc1ccc(C=NNCCCNCCc2ccccc2)cc1 1 c1ccc([*])cc1 C(NCC*)CCNN=Cc1ccc(NC(C)=O)cc1 0.3544972 0.3545
+ | 13.4974 21.1882 92.3249 0.8868209 c1ccc(CC2CNCCC2Nc2ccccc2)cc1 1 c1ccc([*])cc1 c1ccccc1NC1CCNCC1C* 0.8868209 0.8868
+ | 19.8682 28.1170 82.6522 0.8653843 CC1CNCCN1CCC1CCCCN(CCc2ccccc2)C1 1 c1ccc([*])cc1 C1CCCN(CC*)CC1CCN1CCNCC1C 0.8653843 0.8654
+ | 10.1835 18.1532 80.3850 0.7698298 c1ccc(CCNCc2ccncc2)cc1 1 c1ccc([*])cc1 c1nccc(CNCC*)c1 0.7698298 0.7698
+ | 15.9056 19.5759 84.0507 0.8095825 N#CC(C(=O)NCCN1CCNCC1)c1ccccc1 1 c1ccc([*])cc1 O=C(C(C#N)*)NCCN1CCNCC1 0.8095825 0.8096
+ | 19.8699 26.7364 66.6598 0.7296580 CN1CCN(CCCCC2CCN(C(=O)Cc3ccccc3)CCCN2)CC1 1 c1ccc([*])cc1 N1CCCN(C(C*)=O)CCC1CCCCN1CCN(C)CC1 0.7296580 0.7297
+ | 21.3285 28.5942 43.1956 0.5608576 c1ccc(Nc2ncc(-c3ccc(-c4cocn4)cc3)s2)cc1 1 c1ccc([*])cc1 n1cocc1-c1ccc(-c2sc(N*)nc2)cc1 0.5608576 0.5609
+ | 7.8934 10.9704 69.8966 0.6317730 c1ccc(-c2ncccn2)cc1 1 c1ccc([*])cc1 n1cccnc1* 0.6317730 0.6318
+ | 14.3548 24.1512 67.3010 0.7144701 c1ccc(OCCCCN2CCCN(c3ccccc3)CC2)cc1 1 c1ccc([*])cc1 c1ccccc1OCCCCN1CCN(*)CCC1 0.7144701 0.7145
+09:32:55 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1ccccc1N)=C(C)C(C*)N could not be converted
+09:32:55 <INFO> Score: 0.68 Agent NLL: 15.76 Valid:  94% Step: 17
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 8.8438 12.3395 71.1723 0.6524356 Nc1ccccc1-c1ccccc1 1 [*]c1ccccc1 c1cccc(*)c1N 0.6524356 0.6524
+ | 24.3916 27.9036 87.3614 0.9005081 O=C1NCCCNCCN1CC1CCCC(c2ccccc2)C1 1 [*]c1ccccc1 C1C(*)CCCC1CN1CCNCCCNC1=O 0.9005081 0.9005
+ | 9.8026 13.0580 78.7379 0.7171556 N#CC(c1ccccc1)c1ccccc1 1 [*]c1ccccc1 c1ccccc1C(C#N)* 0.7171556 0.7172
+ | 24.1760 30.8622 -30.8621 0.0000000 c1ccccc1N)=C(C)C(C*)N 0 [*]c1ccccc1 c1ccccc1N)=C(C)C(C*)N 0.0000000 0.0000
+ | 10.8158 16.0933 93.1733 0.8536452 Cc1ccc(NC(=O)Cc2ccccc2)cc1 1 [*]c1ccccc1 c1cc(C)ccc1NC(=O)C* 0.8536452 0.8536
+ | 9.4123 18.7220 82.2449 0.7888038 c1ccc(CCN2CCCCC2c2ccccc2)cc1 1 [*]c1ccccc1 c1ccccc1C1CCCCN1CC* 0.7888038 0.7888
+ | 16.5592 20.1472 83.0503 0.8062310 CC(C)(C)CNC(=O)Cc1ccccc1 1 [*]c1ccccc1 C(C)(C)(C)CNC(C*)=O 0.8062310 0.8062
+ | 9.0237 15.1747 88.9678 0.8136134 Cc1ccccc1NCCc1ccccc1 1 [*]c1ccccc1 Cc1ccccc1NCC* 0.8136134 0.8136
+ | 7.7841 11.9047 81.1595 0.7270640 c1ccc(N2CCCCNCC2)cc1 1 [*]c1ccccc1 N1(*)CCNCCCC1 0.7270640 0.7271
+ | 43.0074 54.5179 -39.5770 0.1167257 NC(N)=NCc1ccc(OCC(Cc2ccsc2)NC(=O)C(N)Cc2csc(CNc3ccccc3)c2)cc1 1 [*]c1ccccc1 c1c(CN*)scc1CC(N)C(=O)NC(Cc1ccsc1)COc1ccc(CN=C(N)N)cc1 0.1167257 0.1167
+09:32:55 <INFO> Score: 0.69 Agent NLL: 20.43 Valid: 100% Step: 18
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 10.3618 12.5858 78.2403 0.7095789 O=C1CNCCN(c2ccccc2)CCN1 1 [*]c1ccccc1 C1NCCN(*)CCNC1=O 0.7095789 0.7096
+ | 11.9667 16.7545 86.0141 0.8028797 CC(Cc1ccccc1)N1CCNCC1 1 [*]c1ccccc1 N1(C(C)C*)CCNCC1 0.8028797 0.8029
+ | 7.2598 12.4559 70.1297 0.6452002 c1ccc(Cc2ccccc2)cc1 1 [*]c1ccccc1 c1ccccc1C* 0.6452002 0.6452
+ | 40.1977 45.3471 -4.7261 0.3173518 Cn1c(=O)c(CNCCSSCc2ccsc2)cn1CC#Cc1ccccc1 1 [*]c1ccccc1 Cn1n(CC#C*)cc(CNCCSSCc2ccsc2)c1=O 0.3173518 0.3174
+ | 29.7388 34.2974 44.6154 0.6165057 CN1CCC(CCc2cscc2N)N(Cc2ccccc2-c2ccccc2)CC1 1 [*]c1ccccc1 C1CN(C)CCN(Cc2ccccc2*)C1CCc1cscc1N 0.6165057 0.6165
+ | 19.5262 30.6437 60.6792 0.7134602 CC(O)CCNCC(Cc1ccccc1)N1CCCC1 1 [*]c1ccccc1 C1CCCN1C(C*)CNCCC(O)C 0.7134602 0.7135
+ | 16.5573 22.5035 54.9027 0.6047356 C[n+]1ccc(-c2ccccc2)cc1-c1ccccc1 1 [*]c1ccccc1 c1c(*)cc[n+](C)c1-c1ccccc1 0.6047356 0.6047
+ | 38.4347 42.7655 39.5395 0.6430078 CC(CCNC(=O)CN(C)C(=S)NS(=O)(=O)c1ccccc1)c1ccccc1 1 [*]c1ccccc1 C(C(=O)NCCC(*)C)N(C)C(NS(=O)(=O)c1ccccc1)=S 0.6430078 0.6430
+ | 21.3209 33.5340 64.6110 0.7667581 ONCc1ccsc1CCCc1ccccc1 1 [*]c1ccccc1 *CCCc1sccc1CNO 0.7667581 0.7668
+ | 13.0644 15.6331 87.2801 0.8040090 NC(Cc1ccccc1)c1ccccc1 1 [*]c1ccccc1 C(C(N)c1ccccc1)* 0.8040090 0.8040
+09:32:56 <INFO> Score: 0.70 Agent NLL: 13.98 Valid: 100% Step: 19
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 29.0535 39.8075 26.5328 0.5182836 CC1CCCCCCCN1CCCNC1=NCCCC1c1ccc(-c2ccccc2)cc1 1 c1c([*])cccc1 c1cc(*)ccc1C1CCCN=C1NCCCN1CCCCCCCC1C 0.5182836 0.5183
+ | 12.4455 16.6058 96.7012 0.8852110 Nc1ccc(CN2CCN(c3ccccc3)CCC2=O)cc1 1 c1c([*])cccc1 c1cc(N)ccc1CN1CCN(*)CCC1=O 0.8852110 0.8852
+ | 17.4302 23.5291 83.1941 0.8337752 CCCNC(=O)C1CNCCN1c1ccccc1 1 c1c([*])cccc1 C(CC)NC(C1CNCCN1*)=O 0.8337752 0.8338
+ | 7.3674 12.3371 76.7419 0.6959302 c1ccc(CC2CNCCN2)cc1 1 c1c([*])cccc1 N1CCNCC1C* 0.6959302 0.6959
+ | 20.8262 25.8133 72.5932 0.7688007 O=C(O)c1ccc(-c2ccccc2)n1CCc1ccccc1 1 c1c([*])cccc1 C(Cc1ccccc1)n1c(C(=O)O)ccc1* 0.7688007 0.7688
+ | 25.8301 28.6947 64.4411 0.7276235 COCCCCC(=O)NC(C#N)Cc1ccccc1 1 c1c([*])cccc1 C(CCCC(NC(C*)C#N)=O)OC 0.7276235 0.7276
+ | 6.3627 9.8456 75.2972 0.6651787 c1ccc(C2CCNCC2)cc1 1 c1c([*])cccc1 C1CNCCC1* 0.6651787 0.6652
+ | 9.2243 13.9665 97.6925 0.8723356 CC(NC(=O)Cc1ccccc1)c1ccccc1 1 c1c([*])cccc1 c1ccccc1C(C)NC(=O)C* 0.8723356 0.8723
+ | 8.3950 12.3371 -12.3371 0.0000000 c1ccc(CC2CNCCN2)cc1 2 c1c([*])cccc1 N1CCNCC1C* 0.0000000 0.6959
+ | 17.2067 27.3780 54.5233 0.6398536 O=C1NCCCNC1C(Cc1ccccc1)NCCCc1ccccc1 1 c1c([*])cccc1 c1ccccc1CCCNC(C*)C1NCCCNC1=O 0.6398536 0.6399
+09:32:56 <INFO> Score: 0.68 Agent NLL: 21.03 Valid: 100% Step: 20
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 18.1636 24.0423 71.4631 0.7461359 CN(CCc1ccccc1)Cc1ccc(NCCC(=O)O)cc1 1 c1ccccc1[*] c1cc(CN(C)CC*)ccc1NCCC(O)=O 0.7461359 0.7461
+ | 29.6457 31.1762 74.7020 0.8271736 CSNC(=O)c1cnc(N2CCCNCC2)c(-c2ccccc2)n1 1 c1ccccc1[*] C1CN(c2ncc(C(=O)NSC)nc2*)CCNC1 0.8271736 0.8272
+ | 45.5383 66.0803 -51.3265 0.1152638 CC(c1ccccc1)c1ccc(SCCNCCC(CCNCCCn2cccc2)c2cccnc2)cc1 1 c1ccccc1[*] c1ccncc1C(CCNCCSc1ccc(C(*)C)cc1)CCNCCCn1cccc1 0.1152638 0.1153
+ | 32.3441 41.3359 46.1655 0.6836049 NCCNc1ccnc(=O)n1CC1CCCCC(Cc2ccccc2)NCC1 1 c1ccccc1[*] C1CCCC(C*)NCCC1Cn1c(=O)nccc1NCCN 0.6836049 0.6836
+ | 29.2799 41.7765 39.0875 0.6317495 CCC[n+]1ccc(CNC(CNS(C)(=O)=O)Cc2ccccc2)cc1 1 c1ccccc1[*] C(c1cc[n+](CCC)cc1)NC(C*)CNS(=O)(C)=O 0.6317495 0.6317
+ | 25.7926 36.4232 57.5784 0.7343878 OCCNC(=Cc1sccc1-c1ccccc1)CCO 1 c1ccccc1[*] N(CCO)C(=Cc1sccc1*)CCO 0.7343878 0.7344
+ | 21.2204 24.4304 65.7154 0.7042641 Nc1sc(-c2ccccc2)nc1CNCCN1CCCNCC1 1 c1ccccc1[*] n1c(*)sc(N)c1CNCCN1CCNCCC1 0.7042641 0.7043
+ | 10.1487 12.2067 49.6632 0.4833584 O=C(Cc1ccccc1)NO 1 c1ccccc1[*] O=C(NO)C* 0.4833584 0.4834
+ | 25.7411 35.8027 46.7528 0.6449656 CC(CCCNC(=O)CCCc1ccccc1)S(=O)(=O)c1ccccc1 1 c1ccccc1[*] C(=O)(CCC*)NCCCC(C)S(c1ccccc1)(=O)=O 0.6449656 0.6450
+ | 21.8007 26.7027 86.1603 0.8817428 CC(Cc1ccccc1)NC(=O)Cn1cnccc1=O 1 c1ccccc1[*] C(n1cnccc1=O)C(=O)NC(C)C* 0.8817428 0.8817
+09:32:56 <INFO> Score: 0.75 Agent NLL: 18.71 Valid: 100% Step: 21
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 11.9971 16.0823 79.5406 0.7470540 c1ccc(NC2CCCNCC2)cc1 1 c1ccc([*])cc1 C1C(N*)CCNCC1 0.7470540 0.7471
+ | 35.9227 34.8832 65.4288 0.7836874 S=C(CC1CCNCC1)N1CCN(Cc2ncccc2-c2ccccc2)CC1 1 c1ccc([*])cc1 C(N1CCN(Cc2ncccc2*)CC1)(CC1CCNCC1)=S 0.7836874 0.7837
+ | 10.9030 19.9361 98.6036 0.9260918 c1ccc(CC2CNCCN(Cc3ccccc3)C2)cc1 1 c1ccc([*])cc1 c1ccccc1CN1CCNCC(C*)C1 0.9260918 0.9261
+ | 25.3838 28.7527 79.8463 0.8484304 CN1CCC(=O)N(C2CCNCCC(c3ccccc3)CNC2)CC1 1 c1ccc([*])cc1 C1CNCCC(*)CNCC1N1CCN(C)CCC1=O 0.8484304 0.8484
+ | 13.8459 20.1143 91.2531 0.8700573 CN1CCCN(CC(=O)NCCc2ccccc2)CC1 1 c1ccc([*])cc1 C1CCN(C)CCN1CC(=O)NCC* 0.8700573 0.8701
+ | 16.7755 24.3609 72.2672 0.7549065 c1ccc(CCOc2ccccn2)cc1 1 c1ccc([*])cc1 C(*)COc1ncccc1 0.7549065 0.7549
+ | 13.5806 18.0864 52.9161 0.5547067 O=C(NO)C(Cc1ccccc1)NCc1ccccc1 1 c1ccc([*])cc1 c1ccccc1CNC(C*)C(NO)=O 0.5547067 0.5547
+ | 19.4513 21.7815 82.1750 0.8121603 NCCCCn1ncc(-c2ccccc2)cc1=O 1 c1ccc([*])cc1 C(N)CCCn1ncc(*)cc1=O 0.8121603 0.8122
+ | 21.1395 23.4399 94.0168 0.9176303 CC(Cc1ccccc1)NC(=O)C1CCN(c2ncccn2)CC1 1 c1ccc([*])cc1 C1CN(c2ncccn2)CCC1C(=O)NC(C)C* 0.9176303 0.9176
+ | 4.8894 9.3961 86.9098 0.7523897 c1ccc(Nc2ncccn2)cc1 1 c1ccc([*])cc1 n1cccnc1N* 0.7523897 0.7524
+09:32:56 <INFO> Score: 0.68 Agent NLL: 21.61 Valid: 100% Step: 22
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 17.3922 20.8563 74.4397 0.7444996 NCc1nccn1CCCNc1ccccc1 1 [*]c1ccccc1 N(*)CCCn1ccnc1CN 0.7444996 0.7445
+ | 21.9350 29.7932 26.6036 0.4405999 O=C(Cc1ccccc1)NCCNCCCCNCc1ccccc1O 1 [*]c1ccccc1 C(=O)(C*)NCCNCCCCNCc1ccccc1O 0.4405999 0.4406
+ | 15.6787 21.8140 74.9828 0.7562250 O=C(NCCNCCc1ccccc1)c1ccccc1 1 [*]c1ccccc1 N(CC*)CCNC(=O)c1ccccc1 0.7562250 0.7562
+ | 19.9666 32.0836 80.6019 0.8803553 CC1C=C(C(=O)NCCc2ccccc2)C(C)CC1 1 [*]c1ccccc1 O=C(C1=CC(C)CCC1C)NCC* 0.8803553 0.8804
+ | 7.2911 17.2363 87.2992 0.8166835 c1ccc(CCNc2ccccn2)cc1 1 [*]c1ccccc1 n1ccccc1NCC* 0.8166835 0.8167
+ | 35.5105 49.0033 11.2686 0.4708740 CCC(C(N)Cc1ccccc1)C1CCN(CCNCCN)CCN1 1 [*]c1ccccc1 C1CC(C(C(C*)N)CC)NCCN1CCNCCN 0.4708740 0.4709
+ | 22.5249 28.7113 70.6263 0.7760747 COc1ccc(Cl)cc1OCCN1CCN(c2ccccc2)CCC1=O 1 [*]c1ccccc1 c1c(Cl)ccc(OC)c1OCCN1CCN(*)CCC1=O 0.7760747 0.7761
+ | 26.5957 40.9457 45.8792 0.6783193 c1ccc(CCCN2CCCN(c3ccccc3)CCC2CN2CCNCCSC2)cc1 1 [*]c1ccccc1 c1ccccc1CCCN1CCCN(*)CCC1CN1CCNCCSC1 0.6783193 0.6783
+ | 35.4592 42.7024 55.4209 0.7665880 CCC(C)C(=O)N(C)C(CCN)C(N)Cc1ccccc1 1 [*]c1ccccc1 C(=O)(N(C(C(N)C*)CCN)C)C(CC)C 0.7665880 0.7666
+ | 13.6967 18.2498 81.5870 0.7799750 CSCCC(N)Cc1ccccc1 1 [*]c1ccccc1 C(SC)CC(N)C* 0.7799750 0.7800
+09:32:56 <WARN> reinvent_plugins.normalizers.rdkit_smiles: Cn1c(N)ccc(*)n1 could not be converted
+09:32:57 <INFO> Score: 0.73 Agent NLL: 15.68 Valid:  94% Step: 23
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.6779 23.2112 63.0957 0.6742719 CC(C)[n+]1ccn(Cc2ccccc2)c1 1 c1c([*])cccc1 *Cn1cc[n+](C(C)C)c1 0.6742719 0.6743
+ | 13.9161 23.4009 92.9324 0.9088543 O=S(=O)(NCCc1ccccc1)N1CCCCCCCC1 1 c1c([*])cccc1 *CCNS(=O)(=O)N1CCCCCCCC1 0.9088543 0.9089
+ | 8.7874 14.9366 74.4495 0.6983288 c1ccc(C2CNCCCNC2)cc1 1 c1c([*])cccc1 C1NCCCNCC1* 0.6983288 0.6983
+ | 13.6869 15.3776 -15.3776 0.0000000 Cn1c(N)ccc(*)n1 0 c1c([*])cccc1 Cn1c(N)ccc(*)n1 0.0000000 0.0000
+ | 7.3308 13.2136 95.1934 0.8469298 O=C(NCCc1ccccc1)Nc1ccccc1 1 c1c([*])cccc1 c1ccccc1NC(=O)NCC* 0.8469298 0.8469
+ | 18.4578 25.8947 85.4920 0.8702083 O=c1cccc(-c2ccccc2)n1C1CNCCCN1 1 c1c([*])cccc1 C1NCCCNC1n1c(*)cccc1=O 0.8702083 0.8702
+ | 13.8352 15.8962 72.1562 0.6879098 CN(C)C(=O)CCc1ccccc1 1 c1c([*])cccc1 N(C)(C)C(CC*)=O 0.6879098 0.6879
+ | 22.8325 26.9780 85.9127 0.8819585 CC(C)(Cc1ccccc1)CN1CCCC1C(N)=O 1 c1c([*])cccc1 C(N)(=O)C1CCCN1CC(C)(C)C* 0.8819585 0.8820
+ | 12.4165 16.0165 75.2070 0.7126833 CN(C)c1ccc(-c2ccccc2)cc1 1 c1c([*])cccc1 N(C)(C)c1ccc(*)cc1 0.7126833 0.7127
+ | 8.8461 13.9176 77.7218 0.7159324 c1ccc(C2CCCNCCC2)cc1 1 c1c([*])cccc1 C1CCNCCCC1* 0.7159324 0.7159
+09:32:57 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C1CN=C(CC*)NCCCCN1=CNCCCCCNOCCCCC(=O)O could not be converted
+09:32:57 <INFO> Score: 0.70 Agent NLL: 18.58 Valid:  94% Step: 24
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 11.1153 17.7751 91.3506 0.8525444 O=C1NCCCCCN1CCc1ccccc1 1 c1cc([*])ccc1 O=C1NCCCCCN1CC* 0.8525444 0.8525
+ | 12.5505 13.2586 72.0569 0.6665276 C(=Cc1cccs1)c1ccccc1 1 c1cc([*])ccc1 c1ccsc1C=C* 0.6665276 0.6665
+ | 6.0435 8.9200 56.9690 0.5147578 CCc1ccccc1 1 c1cc([*])ccc1 C(C)* 0.5147578 0.5148
+ | 18.1153 24.3168 66.5269 0.7097161 CCC(c1ccccc1)(c1ccccc1)N1CCCCCCC1 1 c1cc([*])ccc1 c1ccccc1C(N1CCCCCCC1)(*)CC 0.7097161 0.7097
+ | 12.6239 20.6598 91.2045 0.8739394 O=C1CCCCN(c2ccccc2)CCN1Cc1ccccn1 1 c1cc([*])ccc1 n1ccccc1CN1CCN(*)CCCCC1=O 0.8739394 0.8739
+ | 25.0903 32.5322 71.5623 0.8132389 COCCC(C)NC1CN(c2ccccc2)C1 1 c1cc([*])ccc1 C(C(C)NC1CN(*)C1)COC 0.8132389 0.8132
+ | 11.9147 22.0246 80.2040 0.7986612 CCNc1cc(-c2ccccc2)cs1 1 c1cc([*])ccc1 C(C)Nc1scc(*)c1 0.7986612 0.7987
+ | 29.4968 33.6924 56.5272 0.7048404 COCC1CC(N)C(c2ccccc2)CCC1NC(=O)Nc1ccccc1 1 c1cc([*])ccc1 COCC1CC(N)C(*)CCC1NC(=O)Nc1ccccc1 0.7048404 0.7048
+ | 14.4928 20.5823 93.7422 0.8931597 CCN1CCNCCN(C(=O)Cc2ccccc2)CC1 1 c1cc([*])ccc1 C1CNCCN(C(=O)C*)CCN1CC 0.8931597 0.8932
+ | 19.0750 23.4349 60.4105 0.6550421 NC(=O)NCCc1ccc(CNCCc2ccccc2)s1 1 c1cc([*])ccc1 c1cc(CNCC*)sc1CCNC(N)=O 0.6550421 0.6550
+09:32:57 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1c(CC(Nc2scc(*)n3)ccc2)nccc1 could not be converted
+09:32:57 <INFO> Score: 0.63 Agent NLL: 17.80 Valid:  94% Step: 25
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 19.1854 24.0053 94.0027 0.9219376 OC(CN1CCCCCCC1)c1csc(-c2ccccc2)n1 1 c1cccc([*])c1 n1c(*)scc1C(O)CN1CCCCCCC1 0.9219376 0.9219
+ | 24.2991 26.8063 15.1819 0.3280331 O=C(CN1CCCCC1CNCCNc1ccccc1)NO 1 c1cccc([*])c1 O=C(CN1CCCCC1CNCCN*)NO 0.3280331 0.3280
+ | 24.4565 32.1326 60.9121 0.7269115 O=C(C1CCCCCN(CCNCCc2ccccc2)CC1)N1CCCCC1 1 c1cccc([*])c1 C1CN(CCNCC*)CCCCCC1C(=O)N1CCCCC1 0.7269115 0.7269
+ | 9.1808 14.6420 94.8011 0.8550243 O=C(CCc1ccccc1)N1CCCNCC1 1 c1cccc([*])c1 C1CNCCCN1C(CC*)=O 0.8550243 0.8550
+ | 4.9670 8.4543 67.1299 0.5905019 c1ccc(-c2ccccc2)cc1 1 c1cccc([*])c1 c1ccccc1* 0.5905019 0.5905
+ | 31.5385 33.3447 32.8338 0.5170191 CN1CCN(C(=CS(=O)(=O)CCc2ccccc2)C(=O)Nc2ccccc2N)CC1 1 c1cccc([*])c1 C1CN(C)CCN1C(=CS(=O)(=O)CC*)C(=O)Nc1c(N)cccc1 0.5170191 0.5170
+ | 9.1825 13.6071 90.9284 0.8166835 c1ccc(CCNc2ccccn2)cc1 1 c1cccc([*])c1 c1cccnc1NCC* 0.8166835 0.8167
+ | 11.0193 16.2068 86.6419 0.8035052 OC(Cc1ccccc1)c1ccccc1 1 c1cccc([*])c1 c1c(C(O)C*)cccc1 0.8035052 0.8035
+ | 7.6815 8.7028 57.1862 0.5147578 CCc1ccccc1 1 c1cccc([*])c1 C(C)* 0.5147578 0.5148
+ | 14.8510 18.0890 57.3261 0.5891802 CCNC(=S)NCCCc1ccccc1 1 c1cccc([*])c1 C(C)NC(NCCC*)=S 0.5891802 0.5892
+09:32:57 <INFO> Score: 0.80 Agent NLL: 16.50 Valid: 100% Step: 26
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 13.8774 21.5239 76.2194 0.7636190 CN(CCc1ccccc1)Cc1cccn1C 1 c1ccc([*])cc1 Cn1cccc1CN(C)CC* 0.7636190 0.7636
+ | 11.5033 18.6517 99.4055 0.9223217 O=C1CCN(c2ccccc2)CCN1CCNc1ccccc1 1 c1ccc([*])cc1 c1ccccc1NCCN1CCN(*)CCC1=O 0.9223217 0.9223
+ | 33.7306 44.0560 41.5116 0.6684970 O=C1NCC(c2ccccc2)CCCOC(n2cccnc2=O)C1COc1ccccc1 1 c1ccc([*])cc1 c1ccccc1OCC1C(n2c(=O)nccc2)OCCCC(*)CNC1=O 0.6684970 0.6685
+ | 27.0402 34.8309 55.7607 0.7077468 CC(CN(C)C(=O)CCCNCc1ccsc1)c1ccccc1 1 c1ccc([*])cc1 C(N(C)CC(C)*)(=O)CCCNCc1ccsc1 0.7077468 0.7077
+ | 9.8243 16.9241 91.5566 0.8475057 O=C(Cc1ccccc1)Nc1cccnc1 1 c1ccc([*])cc1 n1cccc(NC(=O)C*)c1 0.8475057 0.8475
+ | 13.1258 21.3384 78.1691 0.7774026 O=C1CCCCCCC(Cc2ccccc2)N1Cc1ccccc1 1 c1ccc([*])cc1 c1ccccc1CN1C(C*)CCCCCCC1=O 0.7774026 0.7774
+ | 26.5063 29.0339 70.0639 0.7742016 NC(=O)CC1CNCCC1CS(=O)(=O)CCc1ccccc1 1 c1ccc([*])cc1 C1(CS(CC*)(=O)=O)CCNCC1CC(N)=O 0.7742016 0.7742
+ | 14.2607 21.0516 97.8086 0.9285959 c1ccc(CC2CN(Cc3cccs3)CCCN2)cc1 1 c1ccc([*])cc1 N1CCCN(Cc2sccc2)CC1C* 0.9285959 0.9286
+ | 15.9639 21.4597 69.1054 0.7075401 O=C(c1ccccc1)N1CCCCCCC1 1 c1ccc([*])cc1 O=C(N1CCCCCCC1)* 0.7075401 0.7075
+ | 7.4196 15.2812 93.1996 0.8475057 O=C(Cc1ccccc1)Nc1ccccn1 1 c1ccc([*])cc1 n1ccccc1NC(=O)C* 0.8475057 0.8475
+09:32:58 <INFO> Score: 0.68 Agent NLL: 21.01 Valid: 100% Step: 27
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 10.4118 13.2692 72.0750 0.6667518 CNC(=O)Cc1ccccc1 1 c1cc([*])ccc1 C(=O)(NC)C* 0.6667518 0.6668
+ | 25.5901 37.4886 56.2455 0.7322976 Oc1cccc(OCCOCC(O)Cc2ccccc2)c1 1 c1cc([*])ccc1 C(C(O)C*)OCCOc1cc(O)ccc1 0.7322976 0.7323
+ | 11.2194 18.2647 71.3715 0.7002831 CCC(Cc1ccccc1)c1ccccc1 1 c1cc([*])ccc1 c1ccccc1C(CC)C* 0.7002831 0.7003
+ | 25.5972 28.0130 70.3840 0.7687263 CC(C)(C(=O)N1CCNCCC(CO)NCC1)c1ccccc1 1 c1cc([*])ccc1 C1CNCCN(C(=O)C(*)(C)C)CCNC1CO 0.7687263 0.7687
+ | 6.3438 8.9200 56.9690 0.5147578 CCc1ccccc1 1 c1cc([*])ccc1 C(C)* 0.5147578 0.5148
+ | 13.6944 21.0911 91.3967 0.8788106 O=C1CCCNCCN1CCCc1ccccc1 1 c1cc([*])ccc1 *CCCN1CCNCCCC1=O 0.8788106 0.8788
+ | 14.5212 20.2815 68.7689 0.6957056 CN(CCCCN1CCCC1)c1ccccc1 1 c1cc([*])ccc1 C1CCCN1CCCCN(C)* 0.6957056 0.6957
+ | 36.2504 40.0964 -5.0375 0.2738973 O=C(CCCCS(=O)(=O)Cc1ccccc1CNc1ccccc1)NCCCCc1ccccc1 1 c1cc([*])ccc1 C(S(Cc1c(CN*)cccc1)(=O)=O)CCCC(NCCCCc1ccccc1)=O 0.2738973 0.2739
+ | 18.5099 24.7765 73.9687 0.7714466 NCCCNCC(=O)N1CCCN(c2ccccc2)CCC1 1 c1cc([*])ccc1 O=C(N1CCCN(*)CCC1)CNCCCN 0.7714466 0.7714
+ | 21.0080 27.8353 57.0272 0.6629880 Nc1ccccc1CN1CCN(c2ccccc2)CCC1=CC(=O)O 1 c1cc([*])ccc1 Nc1ccccc1CN1CCN(*)CCC1=CC(=O)O 0.6629880 0.6630
+09:32:58 <INFO> Score: 0.74 Agent NLL: 15.17 Valid: 100% Step: 28
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.7847 22.4702 93.9204 0.9093017 c1ccc(N2CCNCCCN(c3ncccn3)C2)cc1 1 c1c([*])cccc1 n1cccnc1N1CCCNCCN(*)C1 0.9093017 0.9093
+ | 11.6074 22.8874 80.5079 0.8077757 O=C1NCCCNCCC1Cc1ccccc1 1 c1c([*])cccc1 O=C1NCCCNCCC1C* 0.8077757 0.8078
+ | 12.5867 19.4101 83.7223 0.8057217 CCN(Cc1ccccc1)C(=O)C(C)c1ccccc1 1 c1c([*])cccc1 c1ccccc1CN(CC)C(=O)C(C)* 0.8057217 0.8057
+ | 10.4009 14.1158 92.9671 0.8365847 O=C(Cc1ccccc1)N1CCCNCCC1 1 c1c([*])cccc1 C1CNCCCN(C(=O)C*)C1 0.8365847 0.8366
+ | 18.6204 21.8138 95.7711 0.9186326 CN1CCN(Cc2ccccc2NC(=O)Cc2ccccc2)CC1 1 c1c([*])cccc1 C1CN(Cc2ccccc2NC(C*)=O)CCN1C 0.9186326 0.9186
+ | 21.4486 26.1149 51.2719 0.6045842 CN=C(Nc1ccccc1)c1cccs1 1 c1c([*])cccc1 c1sc(C(=NC)N*)cc1 0.6045842 0.6046
+ | 28.3888 40.9176 -2.6587 0.2988976 c1ccc(CSCNNc2cccc(Nc3ccccc3)c2)cc1 1 c1c([*])cccc1 c1ccc(NNCSCc2ccccc2)cc1N* 0.2988976 0.2989
+ | 19.3726 25.7612 77.9634 0.8103482 CS(=O)(=O)CC(=O)NCCN1CCCN(c2ccccc2)CC1 1 c1c([*])cccc1 C(NC(=O)CS(=O)(=O)C)CN1CCN(*)CCC1 0.8103482 0.8103
+ | 15.3311 17.4585 83.5193 0.7888887 Nc1scnc1Cc1ccccc1 1 c1c([*])cccc1 s1c(N)c(C*)nc1 0.7888887 0.7889
+ | 14.0725 19.5973 78.0256 0.7626794 c1ccc(Cn2ccnc2CNc2ccccc2)cc1 1 c1c([*])cccc1 c1ccccc1Cn1c(CN*)ncc1 0.7626794 0.7627
+09:32:58 <INFO> Score: 0.72 Agent NLL: 20.41 Valid: 100% Step: 29
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 16.4441 19.6897 79.1266 0.7720024 CN(C)C(=O)CN(C)C(=O)Cc1ccccc1 1 c1ccccc1[*] N(C)(C)C(=O)CN(C)C(C*)=O 0.7720024 0.7720
+ | 20.0336 25.0806 83.8572 0.8510770 CCSc1ccc(NC(=O)Cc2ccccc2)nn1 1 c1ccccc1[*] C(=O)(C*)Nc1nnc(SCC)cc1 0.8510770 0.8511
+ | 47.2313 53.4218 -42.6079 0.0844834 CSOc1ccccc1NCCCCC(CSCCc1ccccc1)NS(=O)c1ccccc1[N+](=O)[O-] 1 c1ccccc1[*] c1cccc(S(NC(CSCC*)CCCCNc2ccccc2OSC)=O)c1[N+](=O)[O-] 0.0844834 0.0845
+ | 11.7296 17.1355 89.1416 0.8302897 CN1CCC(NCCc2ccccc2)CC1 1 c1ccccc1[*] C1CN(C)CCC1NCC* 0.8302897 0.8303
+ | 9.1908 15.9535 87.1964 0.8058592 CC(CN1CCNCC1)c1ccccc1 1 c1ccccc1[*] C1CNCCN1CC(C)* 0.8058592 0.8059
+ | 23.9579 28.0544 82.7800 0.8658939 C=C(C=C1CNCCNC(=O)C1)Cc1ccccc1 1 c1ccccc1[*] N1CCNCC(=CC(C*)=C)CC1=O 0.8658939 0.8659
+ | 8.9633 16.3401 90.3533 0.8335426 c1ccc(CCN2CCCNCCC2)cc1 1 c1ccccc1[*] C1CCNCCCN1CC* 0.8335426 0.8335
+ | 22.0946 29.8570 69.1053 0.7731431 COCCN(C)Cc1nnccc1Cc1ccccc1 1 c1ccccc1[*] COCCN(C)Cc1nnccc1C* 0.7731431 0.7731
+ | 37.2130 41.5898 -18.1699 0.1829679 COC(=O)C1CCCCCCCC1C=CON=CNCCc1ccccc1 1 c1ccccc1[*] O(N=CNCC*)C=CC1CCCCCCCC1C(OC)=O 0.1829679 0.1830
+ | 27.1809 35.2547 71.0218 0.8302853 CC1CC(OCC2CCN(CCc3ccccc3)CCN2)CCCN1 1 c1ccccc1[*] N1CCN(CC*)CCC1COC1CC(C)NCCC1 0.8302853 0.8303
+09:32:58 <WARN> reinvent_plugins.normalizers.rdkit_smiles: C(C)CCn1ccccc(=O)c1=O)C* could not be converted
+09:32:59 <INFO> Score: 0.68 Agent NLL: 15.37 Valid:  94% Step: 30
+ | Agent Prior Target Score SMILES SMILES_state Input_Scaffold R-groups QED QED (raw)
+ | 11.1935 22.7806 68.3449 0.7119187 c1ccc(CCCOc2ccccn2)cc1 1 c1ccccc1[*] n1ccccc1OCCC* 0.7119187 0.7119
+ | 8.0843 11.6409 73.7033 0.6667518 CNC(=O)Cc1ccccc1 1 c1ccccc1[*] O=C(NC)C* 0.6667518 0.6668
+ | 13.9241 21.4904 66.9402 0.6908644 O=C1CCCCCCC(c2ccccc2)C1 1 c1ccccc1[*] C1C(*)CCCCCCC1=O 0.6908644 0.6909
+ | 15.6609 22.2215 90.3176 0.8792116 c1ccc(C2NCCCCCCN2c2ccccc2)cc1 1 c1ccccc1[*] c1ccccc1C1NCCCCCCN1* 0.8792116 0.8792
+ | 13.0090 18.1997 75.2022 0.7297018 c1ccc(CCCNCCc2ccccc2)cc1 1 c1ccccc1[*] C(*)CNCCCc1ccccc1 0.7297018 0.7297
+ | 16.7183 22.0841 60.0111 0.6413690 CCCCCNCCCc1ccccc1 1 c1ccccc1[*] C(C)CCCNCCC* 0.6413690 0.6414
+ | 16.0368 34.2563 -34.2563 0.0000000 C(C)CCn1ccccc(=O)c1=O)C* 0 c1ccccc1[*] C(C)CCn1ccccc(=O)c1=O)C* 0.0000000 0.0000
+ | 18.2628 24.3407 78.1746 0.8009004 O=S1(=O)CC(c2ccccc2)CCNCCCN1 1 c1ccccc1[*] *C1CCNCCCNS(=O)(=O)C1 0.8009004 0.8009
+ | 9.0509 11.9832 69.6000 0.6373689 NC(=O)Cc1ccccc1 1 c1ccccc1[*] C(N)(=O)C* 0.6373689 0.6374
+ | 8.4306 13.9656 76.4518 0.7063854 c1ccc(CCN2CCCCC2)cc1 1 c1ccccc1[*] C1CCCCN1CC* 0.7063854 0.7064
+09:32:59 <WARN> Maximum number of steps of 30 reached in stage 1. Terminating all stages.
+09:32:59 <INFO> Peak main memory usage: 1411.094 MiB
+09:32:59 <INFO> Finished REINVENT on 2026-11-03

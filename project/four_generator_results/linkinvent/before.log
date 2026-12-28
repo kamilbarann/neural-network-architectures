@@ -1,0 +1,48 @@
+09:33:05 <INFO> Reading run configuration from four_generator_results/linkinvent/before.toml using format toml
+09:33:05 <INFO> Python version 3.11.15
+09:33:05 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:05 <INFO> PyTorch compiled with None
+09:33:05 <INFO> RDKit version 2026.09.1
+09:33:05 <INFO>
+09:33:05 <INFO> Set seed for all random generators to 101
+09:33:05 <INFO> Starting Sampling
+09:33:06 <INFO> priors/linkinvent.prior has valid hash:
+{ 'comments': ['prior from DOI:10.1039/D2DD00115B'],
+  'creation_date': 1764760392.5203488,
+  'date_format': 'UNIX epoch',
+  'hash_id': 'ae4aaecbe62582ccfbdb29e7f874d88d',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.5.0',
+  'model_id': 'def39561b58f4271a2b6adc4492527de',
+  'model_id_format': 'uuid.uuid4 3.12.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': []}
+09:33:06 <INFO> Number of network parameters: 23,686,180
+09:33:06 <INFO> Network architecture:
+EncoderDecoder(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(37, 512)
+      (1): Dropout(p=0, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:33:06 <INFO> Using generator Linkinvent
+09:33:06 <INFO> Writing sampled SMILES to CSV file four_generator_results/linkinvent/before.csv
+09:33:06 <INFO> Sampling 96 SMILES from model priors/linkinvent.prior
+09:33:06 <INFO> Peak main memory usage: 914.422 MiB
+09:33:06 <INFO> Finished REINVENT on 2026-11-03

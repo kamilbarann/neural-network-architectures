@@ -1,0 +1,31 @@
+09:32:19 <INFO> Reading run configuration from four_generator_results/reinvent/before.toml using format toml
+09:32:19 <INFO> Python version 3.11.15
+09:32:19 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:32:19 <INFO> PyTorch compiled with None
+09:32:19 <INFO> RDKit version 2026.09.1
+09:32:19 <INFO>
+09:32:19 <INFO> Set seed for all random generators to 101
+09:32:19 <INFO> Starting Sampling
+09:32:20 <ERRO> priors/reinvent_pubchem.prior has invalid hash:
+{ 'comments': ['test small batch size', 'TL'],
+  'creation_date': 1741157561.98086,
+  'date_format': 'UNIX epoch',
+  'hash_id': 'cb6c8ae795fefcc07c366041382b353d',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.4.1',
+  'model_id': UUID('4178afaa-e86f-4baf-a5e1-2c324c401e7f'),
+  'model_id_format': 'uuid.uuid4 3.10.16',
+  'origina_data_source': 'PubChem 2024-06-03',
+  'updates': [1741606576.2719467]}
+09:32:20 <INFO> Number of network parameters: 5,880,195
+09:32:20 <INFO> Network architecture:
+RNN(
+  (_embedding): Embedding(131, 256)
+  (_rnn): LSTM(256, 512, num_layers=3, batch_first=True)
+  (_linear): Linear(in_features=512, out_features=131, bias=True)
+)
+09:32:20 <INFO> Using generator Reinvent
+09:32:20 <INFO> Writing sampled SMILES to CSV file four_generator_results/reinvent/before.csv
+09:32:20 <INFO> Sampling 96 SMILES from model priors/reinvent_pubchem.prior
+09:32:20 <INFO> Sampled SMILES C1CC(Cn2c(c3c(nc2Nc2ccc(Oc4cc(nnc4)-c4ccccc4)c(Cl)cc2)cccc3)=O)CCN1C failed to sanitize.
+09:32:20 <INFO> Peak main memory usage: 534.141 MiB
+09:32:20 <INFO> Finished REINVENT on 2026-11-03

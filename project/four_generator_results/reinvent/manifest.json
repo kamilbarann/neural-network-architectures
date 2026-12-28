@@ -1,0 +1,13 @@
+{
+  "family": "reinvent",
+  "steps": 30,
+  "samples": 96,
+  "batch": 16,
+  "seed_training": 42,
+  "seed_before": 101,
+  "seed_after": 202,
+  "condition": null,
+  "objective": "QED",
+  "device": "cpu",
+  "prior_sha256": "fe8cd1678452ad292a8f93e97cb19a85959b729e17113e157180d5e69ae89ef3"
+}

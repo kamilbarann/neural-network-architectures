@@ -1,0 +1,9 @@
+run_type = "sampling"
+device = "cpu"
+[parameters]
+model_file = "priors/mol2mol_medium_similarity.prior"
+output_file = "tutorial_outputs/mol2mol.csv"
+num_smiles = 16
+unique_molecules = false
+randomize_smiles = true
+smiles_file = "tutorial_outputs/references.smi"

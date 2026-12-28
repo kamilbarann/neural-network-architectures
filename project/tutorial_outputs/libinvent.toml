@@ -1,0 +1,9 @@
+run_type = "sampling"
+device = "cpu"
+[parameters]
+model_file = "priors/libinvent.prior"
+output_file = "tutorial_outputs/libinvent.csv"
+num_smiles = 16
+unique_molecules = false
+randomize_smiles = true
+smiles_file = "tutorial_outputs/scaffolds.smi"

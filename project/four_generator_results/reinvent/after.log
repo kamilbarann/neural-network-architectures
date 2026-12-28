@@ -1,0 +1,30 @@
+09:32:33 <INFO> Reading run configuration from four_generator_results/reinvent/after.toml using format toml
+09:32:33 <INFO> Python version 3.11.15
+09:32:33 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:32:33 <INFO> PyTorch compiled with None
+09:32:33 <INFO> RDKit version 2026.09.1
+09:32:33 <INFO>
+09:32:33 <INFO> Set seed for all random generators to 202
+09:32:33 <INFO> Starting Sampling
+09:32:33 <INFO> four_generator_results/reinvent/agent.chkpt has valid hash:
+{ 'comments': ['test small batch size', 'TL', 'RL', 'RL'],
+  'creation_date': 1741157561.98086,
+  'date_format': 'UNIX epoch',
+  'hash_id': '1bb05287d4c1361fd09f89cd097a4f44',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': UUID('4178afaa-e86f-4baf-a5e1-2c324c401e7f'),
+  'model_id_format': 'uuid.uuid4 3.10.16',
+  'origina_data_source': 'PubChem 2024-06-03',
+  'updates': [1741606576.2719467, 1793694750.330674, 1793694750.382721]}
+09:32:33 <INFO> Number of network parameters: 5,880,195
+09:32:33 <INFO> Network architecture:
+RNN(
+  (_embedding): Embedding(131, 256)
+  (_rnn): LSTM(256, 512, num_layers=3, batch_first=True)
+  (_linear): Linear(in_features=512, out_features=131, bias=True)
+)
+09:32:33 <INFO> Using generator Reinvent
+09:32:33 <INFO> Writing sampled SMILES to CSV file four_generator_results/reinvent/after.csv
+09:32:33 <INFO> Sampling 96 SMILES from model four_generator_results/reinvent/agent.chkpt
+09:32:33 <INFO> Peak main memory usage: 545.406 MiB
+09:32:33 <INFO> Finished REINVENT on 2026-11-03

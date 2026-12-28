@@ -3,4 +3,7 @@
 __pycache__/
 priors/
 runs/
+*.prior
+*.chkpt
+*.console.log
 .DS_Store

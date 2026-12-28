@@ -1,0 +1,50 @@
+09:33:02 <INFO> Reading run configuration from four_generator_results/libinvent/after.toml using format toml
+09:33:02 <INFO> Python version 3.11.15
+09:33:02 <INFO> PyTorch version 2.12.0 git 7661cd9c6b841b62b7f411aa52ec51f05457263b
+09:33:02 <INFO> PyTorch compiled with None
+09:33:02 <INFO> RDKit version 2026.09.1
+09:33:02 <INFO>
+09:33:02 <INFO> Set seed for all random generators to 202
+09:33:02 <INFO> Starting Sampling
+09:33:02 <INFO> four_generator_results/libinvent/agent.chkpt has valid hash:
+{ 'comments': ['RL'],
+  'creation_date': 0,
+  'date_format': 'UNIX epoch',
+  'hash_id': '240081357b6b8ab062d6c72cf1c5fd5a',
+  'hash_id_format': 'xxhash.xxh3_128_hex 3.8.2',
+  'model_id': '558e4fbd038c4b0ba67b03a025e657c4',
+  'model_id_format': 'uuid.uuid4 3.10.12',
+  'origina_data_source': 'ChEMBL 27',
+  'updates': [1793694779.20878]}
+09:33:02 <INFO> Number of network parameters: 23,686,692
+09:33:02 <INFO> Network architecture:
+Decorator(
+  (_encoder): Encoder(
+    (_embedding): Sequential(
+      (0): Embedding(38, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2, bidirectional=True)
+  )
+  (_decoder): Decoder(
+    (_embedding): Sequential(
+      (0): Embedding(36, 512)
+      (1): Dropout(p=0.2, inplace=False)
+    )
+    (_rnn): LSTM(512, 512, num_layers=3, batch_first=True, dropout=0.2)
+    (_attention): AttentionLayer(
+      (_attention_linear): Sequential(
+        (0): Linear(in_features=1024, out_features=512, bias=True)
+        (1): Tanh()
+      )
+    )
+    (_linear): Linear(in_features=512, out_features=36, bias=True)
+  )
+)
+09:33:02 <INFO> Using generator Libinvent
+09:33:02 <INFO> Writing sampled SMILES to CSV file four_generator_results/libinvent/after.csv
+09:33:02 <INFO> Sampling 96 SMILES from model four_generator_results/libinvent/agent.chkpt
+09:33:03 <WARN> reinvent_plugins.normalizers.rdkit_smiles: CCOCCSc1ncccn1C1CCN(C(=O)C*)CC1 could not be converted
+09:33:03 <WARN> reinvent_plugins.normalizers.rdkit_smiles: c1ncccc1N)C* could not be converted
+09:33:03 <INFO> Peak main memory usage: 875.516 MiB
+09:33:03 <INFO> Finished REINVENT on 2026-11-03
