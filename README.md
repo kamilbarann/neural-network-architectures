@@ -4,9 +4,9 @@ A team project on molecular generation and three PyTorch labs at AGH University 
 
 ## REINVENT4
 
-How much variety does a generator retain when we reward a single property? We compared four pretrained generators before and after 30 steps of reinforcement learning. Each evaluation used 96 fresh samples.
+How much variety does a generator retain when we reward a single property? We compared four pretrained generators before and after 30 steps of reinforcement learning. Each generator had a different task. We evaluated each one on 96 attempts before training and 96 fresh attempts afterwards, using one training seed.
 
-The clearest trade-off appeared in **LinkInvent**. Its mean QED score rose from **0.506 to 0.744**, but the number of distinct molecules fell from **92 to 52**. The model produced more valid samples and repeated itself more often.
+The clearest trade-off appeared in **LinkInvent**. Its mean QED score rose from **0.506 to 0.744**, but the number of distinct molecules fell from **92 to 52**. Of the 96 attempts, 93 were valid before training and 95 afterwards. The share of unique molecules among valid samples fell from **98.9% to 54.7%**.
 
 ![LinkInvent training reward across 30 steps and the distribution of QED scores on fresh samples before and after training.](project/figures/linkinvent.png)
 
@@ -43,7 +43,7 @@ The largest single gain on Imagenette came from changing the training recipe. Wi
 
 ![Validation accuracy for the nine CNN variants. The inverted bottleneck reached 88.4%.](results/imagenette-notebook.jpg)
 
-*Final chart from [Lab 01](lab01/lab_1.ipynb). The axis starts at 60%. [Compare accuracy and throughput](results/imagenette.png).*
+*Final chart from [Lab 01](lab01/lab_1.ipynb). The axis starts at 60%.*
 
 Each variant builds on the previous one. The inverted bottleneck reached **88.4%** at 835 images/s. ConvNeXt-Femto processed **1,898 images/s** at 83.5%. The [results table](results/imagenette.csv) also reports parameters and multiply–accumulate counts.
 
@@ -57,7 +57,7 @@ A separate experiment trained six small encoders from scratch on the 13-class nR
 
 ![Test accuracy across six nRC encoder variants. Sliding window attention reached 88.3%.](results/nrc-notebook.jpg)
 
-*Final comparison from [Lab 02](lab02/lab_2.ipynb). The axis starts at 75%. [Compare the changes in epoch time](results/nrc.png).*
+*Final comparison from [Lab 02](lab02/lab_2.ipynb). The axis starts at 75%.*
 
 The [six runs](results/nrc.csv) used 30 epochs each. Removing padding outside attention reduced median training time per epoch by **32%** relative to the mean-pooling model, with test accuracy moving from 87.6% to 87.5%. The recorded run used padded attention because variable-length FlashAttention was unavailable.
 
@@ -67,9 +67,7 @@ Both architecture comparisons report one recorded run per configuration. The ste
 
 Can a decoder produce a pattern when every input pixel is the same? [Lab 03](lab03/lab_3.ipynb) applies three successive upsampling layers to a constant 4 × 4 input. The transposed convolutions produce visible repeating patterns, while nearest-neighbour interpolation followed by convolution gives a smoother interior.
 
-![Four untrained upsampling methods applied to identical constant inputs. Repeated patterns appear in the two transposed convolutions and, more faintly, in pixel shuffle.](results/upsampling.png)
-
-This CPU example uses random positive weights with seed 0. Each panel shows the mean across eight output channels, scaled independently. The [Lab 03 notebook](lab03/lab_3.ipynb) contains the implementation and checks.
+The [separate CPU demonstration](results/plot.py) uses random positive weights with seed 0. Each panel shows the mean across eight output channels, scaled independently. The [Lab 03 notebook](lab03/lab_3.ipynb) contains the implementation and checks.
 
 ## Run a lab
 
